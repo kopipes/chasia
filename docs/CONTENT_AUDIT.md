@@ -213,3 +213,14 @@ For each page, put the files in `assets/media/<page-id>/` and list them in that 
 - **Facts confirmed by the documents and added to the pages:** Cambridge Checkpoint, May 2025, “Outstanding (50/50)” in English, Mathematics and Science. Head of Events and Projects Feb – Dec 2024. School Vice-Captain Aug – Dec 2024. Grade 5 Top Student award given at the Primary Academic Awards Presentation, 27 Aug 2024. Vice School Captain message published in the primary yearbook.
 - The WSC qualification letter (11 Sept 2024) refers to the Global Round in 2024 and the Tournament of Champions at Yale in November 2024. This confirms decision 2.
 - Some documents and photos show other students' names and faces (WSC team letter, team photos). Per the 15 Nov update to decision 14, no extra permission is needed.
+
+---
+
+## 9. Drive re-import (8 Dec 2026)
+
+The Drive folder was reorganised and extended, so all media was re-imported from scratch. **311 images on 46 pages**, ~89 MB, no file over 600 KB. Videos are still not imported.
+
+- **Paintings renamed in Drive:** “Burning Borneo” → **“Paradise Lost”** (same painting: burning forest with an orangutan), “Mother’s Love Doesn’t Fade” → **“Forget Me Not”**. Pages renamed accordingly (page IDs unchanged).
+- **New content now on the site:** Grade 8 graded writing (5 pieces), Fast Fashion seminar poster, Vice Captain campaign poster, Carbon Credit (Perhutani company visit), Retail Green Rubric (store visits), dementia centre sessions (2026), student council senior home visit (2025), iftar meal sharing, Friday’s Blessing (5 photos), Taekwondo photo, more paintings (landscape, waterfall), finished pottery pieces (three-sectional server, decorative pieces, bowl from Fayoum, pitcher from Jogja), more travel photos (Saudi Arabia, Türkiye, Egypt, Australia, Thailand, Singapore, USA, Bali, Bandung, Sentul, Sumatera), cooking (ABC Cooking, Maison Bleu, at home), **Reading** (14 books) and **Cinema** (10 films), Legoland New York.
+- **Removed from Drive, so no longer on the site:** the 2024 Companionship photos folder, the extra Teapot/Pitcher work-in-progress photos and 4 of the 6 batik photos.
+- **Still not placed:** `03 Debate / Chasia Debate 03.HEIC` (no year).

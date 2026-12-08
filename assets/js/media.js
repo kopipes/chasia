@@ -553,21 +553,175 @@ window.MEDIA = {
    "doc": true
   }
  ],
+ "writing-grade-8": [
+  {
+   "src": "assets/media/writing-grade-8/01.jpg",
+   "thumb": "assets/media/writing-grade-8/01-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 1",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/02.jpg",
+   "thumb": "assets/media/writing-grade-8/02-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 2",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/03.jpg",
+   "thumb": "assets/media/writing-grade-8/03-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 3",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/04.jpg",
+   "thumb": "assets/media/writing-grade-8/04-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 4",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/05.jpg",
+   "thumb": "assets/media/writing-grade-8/05-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 5",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/06.jpg",
+   "thumb": "assets/media/writing-grade-8/06-t.jpg",
+   "caption": "Grade 8 writing — English Narrative — page 6",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/07.jpg",
+   "thumb": "assets/media/writing-grade-8/07-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 1",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/08.jpg",
+   "thumb": "assets/media/writing-grade-8/08-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 2",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/09.jpg",
+   "thumb": "assets/media/writing-grade-8/09-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 3",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/10.jpg",
+   "thumb": "assets/media/writing-grade-8/10-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 4",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/11.jpg",
+   "thumb": "assets/media/writing-grade-8/11-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 5",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/12.jpg",
+   "thumb": "assets/media/writing-grade-8/12-t.jpg",
+   "caption": "Grade 8 writing — English News Report — page 6",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/13.jpg",
+   "thumb": "assets/media/writing-grade-8/13-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 Test — page 1",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/14.jpg",
+   "thumb": "assets/media/writing-grade-8/14-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 Test — page 2",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/15.jpg",
+   "thumb": "assets/media/writing-grade-8/15-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 Test — page 3",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/16.jpg",
+   "thumb": "assets/media/writing-grade-8/16-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 Test — page 4",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/17.jpg",
+   "thumb": "assets/media/writing-grade-8/17-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 — page 1",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/18.jpg",
+   "thumb": "assets/media/writing-grade-8/18-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 — page 2",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/19.jpg",
+   "thumb": "assets/media/writing-grade-8/19-t.jpg",
+   "caption": "Grade 8 writing — Geography CA2 — page 3",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/20.jpg",
+   "thumb": "assets/media/writing-grade-8/20-t.jpg",
+   "caption": "Grade 8 writing — History CA1 — page 1",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/21.jpg",
+   "thumb": "assets/media/writing-grade-8/21-t.jpg",
+   "caption": "Grade 8 writing — History CA1 — page 2",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/22.jpg",
+   "thumb": "assets/media/writing-grade-8/22-t.jpg",
+   "caption": "Grade 8 writing — History CA1 — page 3",
+   "doc": true
+  },
+  {
+   "src": "assets/media/writing-grade-8/23.jpg",
+   "thumb": "assets/media/writing-grade-8/23-t.jpg",
+   "caption": "Grade 8 writing — History CA1 — page 4",
+   "doc": true
+  }
+ ],
+ "fast-fashion-seminar": [
+  {
+   "src": "assets/media/fast-fashion-seminar/01.jpg",
+   "thumb": "assets/media/fast-fashion-seminar/01-t.jpg",
+   "caption": "Poster for the seminar and donation drive"
+  }
+ ],
+ "fintech-camp": [
+  {
+   "src": "assets/media/fintech-camp/01.jpg",
+   "thumb": "assets/media/fintech-camp/01-t.jpg",
+   "caption": "Certificate of Completion — SPH Lippo Village Summer Program 2025"
+  }
+ ],
  "vice-captain": [
   {
    "src": "assets/media/vice-captain/01.jpg",
    "thumb": "assets/media/vice-captain/01-t.jpg",
-   "caption": "School Vice Captain"
+   "caption": "Vice Captain campaign poster"
   },
   {
    "src": "assets/media/vice-captain/02.jpg",
    "thumb": "assets/media/vice-captain/02-t.jpg",
-   "caption": "Primary Student Council"
+   "caption": "School Vice Captain"
   },
   {
    "src": "assets/media/vice-captain/03.jpg",
    "thumb": "assets/media/vice-captain/03-t.jpg",
-   "caption": "School Vice Captain"
+   "caption": "Primary Student Council"
   },
   {
    "src": "assets/media/vice-captain/04.jpg",
@@ -575,13 +729,18 @@ window.MEDIA = {
    "caption": "School Vice Captain"
   },
   {
-   "src": "assets/media/vice-captain/06.jpg",
-   "thumb": "assets/media/vice-captain/06-t.jpg",
+   "src": "assets/media/vice-captain/05.jpg",
+   "thumb": "assets/media/vice-captain/05-t.jpg",
+   "caption": "School Vice Captain"
+  },
+  {
+   "src": "assets/media/vice-captain/07.jpg",
+   "thumb": "assets/media/vice-captain/07-t.jpg",
    "caption": ""
   },
   {
-   "src": "assets/media/vice-captain/05.jpg",
-   "thumb": "assets/media/vice-captain/05-t.jpg",
+   "src": "assets/media/vice-captain/06.jpg",
+   "thumb": "assets/media/vice-captain/06-t.jpg",
    "caption": "Message from the School Vice Captain (yearbook)",
    "doc": true
   }
@@ -649,6 +808,121 @@ window.MEDIA = {
    "src": "assets/media/paskibra-conductor/07.jpg",
    "thumb": "assets/media/paskibra-conductor/07-t.jpg",
    "caption": "Paskibra — Independence Day ceremony"
+  },
+  {
+   "src": "assets/media/paskibra-conductor/08.jpg",
+   "thumb": "assets/media/paskibra-conductor/08-t.jpg",
+   "caption": "Paskibra — Independence Day ceremony"
+  }
+ ],
+ "carbon-credit": [
+  {
+   "src": "assets/media/carbon-credit/01.jpg",
+   "thumb": "assets/media/carbon-credit/01-t.jpg",
+   "caption": "Company visit to Perhutani"
+  },
+  {
+   "src": "assets/media/carbon-credit/02.jpg",
+   "thumb": "assets/media/carbon-credit/02-t.jpg",
+   "caption": "Company visit to Perhutani"
+  }
+ ],
+ "retail-green-rubric": [
+  {
+   "src": "assets/media/retail-green-rubric/01.jpg",
+   "thumb": "assets/media/retail-green-rubric/01-t.jpg",
+   "caption": "Green retail store visit"
+  },
+  {
+   "src": "assets/media/retail-green-rubric/02.jpg",
+   "thumb": "assets/media/retail-green-rubric/02-t.jpg",
+   "caption": "Green retail store visit"
+  }
+ ],
+ "elderly-tech": [
+  {
+   "src": "assets/media/elderly-tech/01.jpg",
+   "thumb": "assets/media/elderly-tech/01-t.jpg",
+   "caption": "Session at a dementia care centre"
+  },
+  {
+   "src": "assets/media/elderly-tech/02.jpg",
+   "thumb": "assets/media/elderly-tech/02-t.jpg",
+   "caption": "Session at a dementia care centre"
+  },
+  {
+   "src": "assets/media/elderly-tech/03.jpg",
+   "thumb": "assets/media/elderly-tech/03-t.jpg",
+   "caption": "Session at a dementia care centre"
+  },
+  {
+   "src": "assets/media/elderly-tech/04.jpg",
+   "thumb": "assets/media/elderly-tech/04-t.jpg",
+   "caption": "Session at a dementia care centre"
+  },
+  {
+   "src": "assets/media/elderly-tech/05.jpg",
+   "thumb": "assets/media/elderly-tech/05-t.jpg",
+   "caption": "Session at a dementia care centre"
+  },
+  {
+   "src": "assets/media/elderly-tech/06.jpg",
+   "thumb": "assets/media/elderly-tech/06-t.jpg",
+   "caption": "Session at a dementia care centre"
+  }
+ ],
+ "elderly-holiday": [
+  {
+   "src": "assets/media/elderly-holiday/01.jpg",
+   "thumb": "assets/media/elderly-holiday/01-t.jpg",
+   "caption": "Student council visit to a senior home"
+  },
+  {
+   "src": "assets/media/elderly-holiday/02.jpg",
+   "thumb": "assets/media/elderly-holiday/02-t.jpg",
+   "caption": "Student council visit to a senior home"
+  },
+  {
+   "src": "assets/media/elderly-holiday/03.jpg",
+   "thumb": "assets/media/elderly-holiday/03-t.jpg",
+   "caption": "Student council visit to a senior home"
+  },
+  {
+   "src": "assets/media/elderly-holiday/04.jpg",
+   "thumb": "assets/media/elderly-holiday/04-t.jpg",
+   "caption": "Student council visit to a senior home"
+  },
+  {
+   "src": "assets/media/elderly-holiday/05.jpg",
+   "thumb": "assets/media/elderly-holiday/05-t.jpg",
+   "caption": "Student council visit to a senior home"
+  },
+  {
+   "src": "assets/media/elderly-holiday/06.jpg",
+   "thumb": "assets/media/elderly-holiday/06-t.jpg",
+   "caption": "Student council visit to a senior home"
+  }
+ ],
+ "ramadhan-iftar": [
+  {
+   "src": "assets/media/ramadhan-iftar/01.jpg",
+   "thumb": "assets/media/ramadhan-iftar/01-t.jpg",
+   "caption": "Iftar meal sharing"
+  },
+  {
+   "src": "assets/media/ramadhan-iftar/02.jpg",
+   "thumb": "assets/media/ramadhan-iftar/02-t.jpg",
+   "caption": "Iftar Meal Sharing"
+  },
+  {
+   "src": "assets/media/ramadhan-iftar/03.jpg",
+   "thumb": "assets/media/ramadhan-iftar/03-t.jpg",
+   "caption": "Iftar Meal Sharing"
+  },
+  {
+   "src": "assets/media/ramadhan-iftar/04.jpg",
+   "thumb": "assets/media/ramadhan-iftar/04-t.jpg",
+   "caption": "Iftar Meal Sharing"
   }
  ],
  "ramadhan-hamper": [
@@ -667,7 +941,27 @@ window.MEDIA = {
   {
    "src": "assets/media/friday-blessing/01.jpg",
    "thumb": "assets/media/friday-blessing/01-t.jpg",
-   "caption": "Friday’s Blessing snack boxes"
+   "caption": "Friday’s Blessing snack sharing"
+  },
+  {
+   "src": "assets/media/friday-blessing/02.jpg",
+   "thumb": "assets/media/friday-blessing/02-t.jpg",
+   "caption": "Friday’s Blessing snack sharing"
+  },
+  {
+   "src": "assets/media/friday-blessing/03.jpg",
+   "thumb": "assets/media/friday-blessing/03-t.jpg",
+   "caption": "Friday’s Blessing snack sharing"
+  },
+  {
+   "src": "assets/media/friday-blessing/04.jpg",
+   "thumb": "assets/media/friday-blessing/04-t.jpg",
+   "caption": "Friday’s Blessing snack sharing"
+  },
+  {
+   "src": "assets/media/friday-blessing/05.jpg",
+   "thumb": "assets/media/friday-blessing/05-t.jpg",
+   "caption": "Friday’s Blessing snack sharing"
   }
  ],
  "total-football-school": [
@@ -729,58 +1023,45 @@ window.MEDIA = {
    "caption": "Swimming"
   }
  ],
- "burning-borneo": [
+ "taekwondo": [
   {
-   "src": "assets/media/burning-borneo/01.jpg",
-   "thumb": "assets/media/burning-borneo/01-t.jpg",
-   "caption": ""
+   "src": "assets/media/taekwondo/01.jpg",
+   "thumb": "assets/media/taekwondo/01-t.jpg",
+   "caption": "Taekwondo"
   }
  ],
  "mothers-love": [
   {
    "src": "assets/media/mothers-love/01.jpg",
    "thumb": "assets/media/mothers-love/01-t.jpg",
-   "caption": ""
+   "caption": "“Forget Me Not”, oil on canvas"
   },
   {
    "src": "assets/media/mothers-love/02.jpg",
    "thumb": "assets/media/mothers-love/02-t.jpg",
-   "caption": ""
+   "caption": "With the finished painting, “Forget Me Not”"
+  }
+ ],
+ "burning-borneo": [
+  {
+   "src": "assets/media/burning-borneo/01.jpg",
+   "thumb": "assets/media/burning-borneo/01-t.jpg",
+   "caption": "“Paradise Lost”, acrylic on canvas"
   },
   {
-   "src": "assets/media/mothers-love/03.jpg",
-   "thumb": "assets/media/mothers-love/03-t.jpg",
-   "caption": ""
+   "src": "assets/media/burning-borneo/02.jpg",
+   "thumb": "assets/media/burning-borneo/02-t.jpg",
+   "caption": "“Paradise Lost”, acrylic on canvas"
   },
   {
-   "src": "assets/media/mothers-love/04.jpg",
-   "thumb": "assets/media/mothers-love/04-t.jpg",
-   "caption": ""
+   "src": "assets/media/burning-borneo/03.jpg",
+   "thumb": "assets/media/burning-borneo/03-t.jpg",
+   "caption": "“Paradise Lost”, acrylic on canvas"
   },
   {
-   "src": "assets/media/mothers-love/05.jpg",
-   "thumb": "assets/media/mothers-love/05-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/mothers-love/06.jpg",
-   "thumb": "assets/media/mothers-love/06-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/mothers-love/07.jpg",
-   "thumb": "assets/media/mothers-love/07-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/mothers-love/08.jpg",
-   "thumb": "assets/media/mothers-love/08-t.jpg",
-   "caption": "“Mother’s Love Doesn’t Fade”, oil on canvas"
-  },
-  {
-   "src": "assets/media/mothers-love/09.jpg",
-   "thumb": "assets/media/mothers-love/09-t.jpg",
-   "caption": ""
+   "src": "assets/media/burning-borneo/04.jpg",
+   "thumb": "assets/media/burning-borneo/04-t.jpg",
+   "caption": "“Paradise Lost”, acrylic on canvas"
   }
  ],
  "painting-collection": [
@@ -792,62 +1073,40 @@ window.MEDIA = {
   {
    "src": "assets/media/painting-collection/02.jpg",
    "thumb": "assets/media/painting-collection/02-t.jpg",
-   "caption": "Orange still life"
+   "caption": "Landscape"
   },
   {
    "src": "assets/media/painting-collection/03.jpg",
    "thumb": "assets/media/painting-collection/03-t.jpg",
-   "caption": "Pop art pet portrait"
+   "caption": "Orange still life"
   },
   {
    "src": "assets/media/painting-collection/04.jpg",
    "thumb": "assets/media/painting-collection/04-t.jpg",
-   "caption": "Sunset seascape"
+   "caption": "Pop art pet portrait"
   },
   {
    "src": "assets/media/painting-collection/05.jpg",
    "thumb": "assets/media/painting-collection/05-t.jpg",
-   "caption": "Cherry blossom waterfall"
-  }
- ],
- "teapot-cups": [
-  {
-   "src": "assets/media/teapot-cups/01.jpg",
-   "thumb": "assets/media/teapot-cups/01-t.jpg",
-   "caption": ""
+   "caption": "Sunset seascape"
   },
   {
-   "src": "assets/media/teapot-cups/02.jpg",
-   "thumb": "assets/media/teapot-cups/02-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/teapot-cups/03.jpg",
-   "thumb": "assets/media/teapot-cups/03-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/teapot-cups/04.jpg",
-   "thumb": "assets/media/teapot-cups/04-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/teapot-cups/05.jpg",
-   "thumb": "assets/media/teapot-cups/05-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/teapot-cups/06.jpg",
-   "thumb": "assets/media/teapot-cups/06-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/teapot-cups/07.jpg",
-   "thumb": "assets/media/teapot-cups/07-t.jpg",
-   "caption": ""
+   "src": "assets/media/painting-collection/06.jpg",
+   "thumb": "assets/media/painting-collection/06-t.jpg",
+   "caption": "Waterfall with cherry blossoms"
   }
  ],
  "cookie-platters": [
+  {
+   "src": "assets/media/cookie-platters/11.jpg",
+   "thumb": "assets/media/cookie-platters/11-t.jpg",
+   "caption": "Three-sectional server"
+  },
+  {
+   "src": "assets/media/cookie-platters/12.jpg",
+   "thumb": "assets/media/cookie-platters/12-t.jpg",
+   "caption": "Crescent Moon Cookies Platter"
+  },
   {
    "src": "assets/media/cookie-platters/01.jpg",
    "thumb": "assets/media/cookie-platters/01-t.jpg",
@@ -897,19 +1156,14 @@ window.MEDIA = {
    "src": "assets/media/cookie-platters/10.jpg",
    "thumb": "assets/media/cookie-platters/10-t.jpg",
    "caption": ""
-  },
-  {
-   "src": "assets/media/cookie-platters/11.jpg",
-   "thumb": "assets/media/cookie-platters/11-t.jpg",
-   "caption": ""
-  },
-  {
-   "src": "assets/media/cookie-platters/12.jpg",
-   "thumb": "assets/media/cookie-platters/12-t.jpg",
-   "caption": ""
   }
  ],
  "keychains-figurines": [
+  {
+   "src": "assets/media/keychains-figurines/11.jpg",
+   "thumb": "assets/media/keychains-figurines/11-t.jpg",
+   "caption": "Keychains"
+  },
   {
    "src": "assets/media/keychains-figurines/01.jpg",
    "thumb": "assets/media/keychains-figurines/01-t.jpg",
@@ -961,26 +1215,30 @@ window.MEDIA = {
    "caption": ""
   }
  ],
+ "teapot-cups": [
+  {
+   "src": "assets/media/teapot-cups/01.jpg",
+   "thumb": "assets/media/teapot-cups/01-t.jpg",
+   "caption": "Teapot and cups set"
+  }
+ ],
+ "pottery-collection": [
+  {
+   "src": "assets/media/pottery-collection/01.jpg",
+   "thumb": "assets/media/pottery-collection/01-t.jpg",
+   "caption": "Decorative pieces"
+  },
+  {
+   "src": "assets/media/pottery-collection/02.jpg",
+   "thumb": "assets/media/pottery-collection/02-t.jpg",
+   "caption": "Bowl (Fayoum)"
+  }
+ ],
  "pitcher": [
   {
    "src": "assets/media/pitcher/01.jpg",
    "thumb": "assets/media/pitcher/01-t.jpg",
-   "caption": "Pitcher, thrown on the manual wheel"
-  },
-  {
-   "src": "assets/media/pitcher/02.jpg",
-   "thumb": "assets/media/pitcher/02-t.jpg",
-   "caption": "Pitcher, thrown on the manual wheel"
-  },
-  {
-   "src": "assets/media/pitcher/03.jpg",
-   "thumb": "assets/media/pitcher/03-t.jpg",
-   "caption": "Pitcher, thrown on the manual wheel"
-  },
-  {
-   "src": "assets/media/pitcher/04.jpg",
-   "thumb": "assets/media/pitcher/04-t.jpg",
-   "caption": "Pitcher, thrown on the manual wheel"
+   "caption": "Pitcher (Jogja)"
   }
  ],
  "batik-flowers": [
@@ -993,42 +1251,127 @@ window.MEDIA = {
    "src": "assets/media/batik-flowers/02.jpg",
    "thumb": "assets/media/batik-flowers/02-t.jpg",
    "caption": "Batik tulis — flowers"
-  },
-  {
-   "src": "assets/media/batik-flowers/03.jpg",
-   "thumb": "assets/media/batik-flowers/03-t.jpg",
-   "caption": "Batik tulis — flowers"
-  },
-  {
-   "src": "assets/media/batik-flowers/04.jpg",
-   "thumb": "assets/media/batik-flowers/04-t.jpg",
-   "caption": "Batik tulis — flowers"
-  },
-  {
-   "src": "assets/media/batik-flowers/05.jpg",
-   "thumb": "assets/media/batik-flowers/05-t.jpg",
-   "caption": "Batik tulis — flowers"
-  },
-  {
-   "src": "assets/media/batik-flowers/06.jpg",
-   "thumb": "assets/media/batik-flowers/06-t.jpg",
-   "caption": "Batik tulis — flowers"
   }
  ],
  "travel-international": [
   {
    "src": "assets/media/travel-international/01.jpg",
    "thumb": "assets/media/travel-international/01-t.jpg",
-   "caption": "Phuket, Thailand"
+   "caption": "Madinah, Saudi Arabia"
   },
   {
    "src": "assets/media/travel-international/02.jpg",
    "thumb": "assets/media/travel-international/02-t.jpg",
-   "caption": "Carmel, California, USA"
+   "caption": "Makkah, Saudi Arabia"
   },
   {
    "src": "assets/media/travel-international/03.jpg",
    "thumb": "assets/media/travel-international/03-t.jpg",
+   "caption": "Australia"
+  },
+  {
+   "src": "assets/media/travel-international/04.jpg",
+   "thumb": "assets/media/travel-international/04-t.jpg",
+   "caption": "Australia"
+  },
+  {
+   "src": "assets/media/travel-international/05.jpg",
+   "thumb": "assets/media/travel-international/05-t.jpg",
+   "caption": "Australia"
+  },
+  {
+   "src": "assets/media/travel-international/06.jpg",
+   "thumb": "assets/media/travel-international/06-t.jpg",
+   "caption": "Brisbane, Australia"
+  },
+  {
+   "src": "assets/media/travel-international/07.jpg",
+   "thumb": "assets/media/travel-international/07-t.jpg",
+   "caption": "Great Ocean Road, Australia"
+  },
+  {
+   "src": "assets/media/travel-international/08.jpg",
+   "thumb": "assets/media/travel-international/08-t.jpg",
+   "caption": "Sydney, Australia"
+  },
+  {
+   "src": "assets/media/travel-international/09.jpg",
+   "thumb": "assets/media/travel-international/09-t.jpg",
+   "caption": "Cairo, Egypt"
+  },
+  {
+   "src": "assets/media/travel-international/10.jpg",
+   "thumb": "assets/media/travel-international/10-t.jpg",
+   "caption": "Fayoum, Egypt"
+  },
+  {
+   "src": "assets/media/travel-international/11.jpg",
+   "thumb": "assets/media/travel-international/11-t.jpg",
+   "caption": "Luxor, Egypt"
+  },
+  {
+   "src": "assets/media/travel-international/12.jpg",
+   "thumb": "assets/media/travel-international/12-t.jpg",
+   "caption": "Singapore"
+  },
+  {
+   "src": "assets/media/travel-international/13.jpg",
+   "thumb": "assets/media/travel-international/13-t.jpg",
+   "caption": "Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/14.jpg",
+   "thumb": "assets/media/travel-international/14-t.jpg",
+   "caption": "Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/15.jpg",
+   "thumb": "assets/media/travel-international/15-t.jpg",
+   "caption": "Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/16.jpg",
+   "thumb": "assets/media/travel-international/16-t.jpg",
+   "caption": "Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/17.jpg",
+   "thumb": "assets/media/travel-international/17-t.jpg",
+   "caption": "Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/18.jpg",
+   "thumb": "assets/media/travel-international/18-t.jpg",
+   "caption": "Bangkok, Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/19.jpg",
+   "thumb": "assets/media/travel-international/19-t.jpg",
+   "caption": "Phuket, Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/20.jpg",
+   "thumb": "assets/media/travel-international/20-t.jpg",
+   "caption": "Phuket, Thailand"
+  },
+  {
+   "src": "assets/media/travel-international/21.jpg",
+   "thumb": "assets/media/travel-international/21-t.jpg",
+   "caption": "Cappadocia, Türkiye"
+  },
+  {
+   "src": "assets/media/travel-international/22.jpg",
+   "thumb": "assets/media/travel-international/22-t.jpg",
+   "caption": "Istanbul, Türkiye"
+  },
+  {
+   "src": "assets/media/travel-international/23.jpg",
+   "thumb": "assets/media/travel-international/23-t.jpg",
+   "caption": "Carmel, California, USA"
+  },
+  {
+   "src": "assets/media/travel-international/24.jpg",
+   "thumb": "assets/media/travel-international/24-t.jpg",
    "caption": "New York City, USA"
   }
  ],
@@ -1046,99 +1389,355 @@ window.MEDIA = {
   {
    "src": "assets/media/travel-domestic/03.jpg",
    "thumb": "assets/media/travel-domestic/03-t.jpg",
-   "caption": "Cisarua"
+   "caption": "Bali"
   },
   {
    "src": "assets/media/travel-domestic/04.jpg",
    "thumb": "assets/media/travel-domestic/04-t.jpg",
-   "caption": "Cisarua"
+   "caption": "Bali"
   },
   {
    "src": "assets/media/travel-domestic/05.jpg",
    "thumb": "assets/media/travel-domestic/05-t.jpg",
-   "caption": "Cisarua"
+   "caption": "Bali"
   },
   {
    "src": "assets/media/travel-domestic/06.jpg",
    "thumb": "assets/media/travel-domestic/06-t.jpg",
-   "caption": "Jogja"
+   "caption": "Bali"
   },
   {
    "src": "assets/media/travel-domestic/07.jpg",
    "thumb": "assets/media/travel-domestic/07-t.jpg",
-   "caption": "Jogja"
+   "caption": "Waterfall, Bali"
   },
   {
    "src": "assets/media/travel-domestic/08.jpg",
    "thumb": "assets/media/travel-domestic/08-t.jpg",
-   "caption": "Jogja"
+   "caption": "Waterfall, Bali"
   },
   {
    "src": "assets/media/travel-domestic/09.jpg",
    "thumb": "assets/media/travel-domestic/09-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/10.jpg",
+   "thumb": "assets/media/travel-domestic/10-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/11.jpg",
+   "thumb": "assets/media/travel-domestic/11-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/12.jpg",
+   "thumb": "assets/media/travel-domestic/12-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/13.jpg",
+   "thumb": "assets/media/travel-domestic/13-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/14.jpg",
+   "thumb": "assets/media/travel-domestic/14-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/15.jpg",
+   "thumb": "assets/media/travel-domestic/15-t.jpg",
+   "caption": "Bandung"
+  },
+  {
+   "src": "assets/media/travel-domestic/16.jpg",
+   "thumb": "assets/media/travel-domestic/16-t.jpg",
+   "caption": "Cisarua"
+  },
+  {
+   "src": "assets/media/travel-domestic/17.jpg",
+   "thumb": "assets/media/travel-domestic/17-t.jpg",
+   "caption": "Cisarua"
+  },
+  {
+   "src": "assets/media/travel-domestic/18.jpg",
+   "thumb": "assets/media/travel-domestic/18-t.jpg",
+   "caption": "Cisarua"
+  },
+  {
+   "src": "assets/media/travel-domestic/19.jpg",
+   "thumb": "assets/media/travel-domestic/19-t.jpg",
    "caption": "Jogja"
+  },
+  {
+   "src": "assets/media/travel-domestic/20.jpg",
+   "thumb": "assets/media/travel-domestic/20-t.jpg",
+   "caption": "Jogja"
+  },
+  {
+   "src": "assets/media/travel-domestic/21.jpg",
+   "thumb": "assets/media/travel-domestic/21-t.jpg",
+   "caption": "Jogja"
+  },
+  {
+   "src": "assets/media/travel-domestic/22.jpg",
+   "thumb": "assets/media/travel-domestic/22-t.jpg",
+   "caption": "Jogja"
+  },
+  {
+   "src": "assets/media/travel-domestic/23.jpg",
+   "thumb": "assets/media/travel-domestic/23-t.jpg",
+   "caption": "Sentul"
+  },
+  {
+   "src": "assets/media/travel-domestic/24.jpg",
+   "thumb": "assets/media/travel-domestic/24-t.jpg",
+   "caption": "Sentul"
+  },
+  {
+   "src": "assets/media/travel-domestic/25.jpg",
+   "thumb": "assets/media/travel-domestic/25-t.jpg",
+   "caption": "Sentul"
+  },
+  {
+   "src": "assets/media/travel-domestic/26.jpg",
+   "thumb": "assets/media/travel-domestic/26-t.jpg",
+   "caption": "Medan, Sumatera"
+  },
+  {
+   "src": "assets/media/travel-domestic/27.jpg",
+   "thumb": "assets/media/travel-domestic/27-t.jpg",
+   "caption": "Samosir, Sumatera"
+  },
+  {
+   "src": "assets/media/travel-domestic/28.jpg",
+   "thumb": "assets/media/travel-domestic/28-t.jpg",
+   "caption": "Samosir, Sumatera"
+  },
+  {
+   "src": "assets/media/travel-domestic/29.jpg",
+   "thumb": "assets/media/travel-domestic/29-t.jpg",
+   "caption": "Lake Toba, Sumatera"
   }
  ],
  "cooking": [
   {
    "src": "assets/media/cooking/01.jpg",
    "thumb": "assets/media/cooking/01-t.jpg",
-   "caption": "Cooking class at Maison Bleu"
+   "caption": "Rocher cake — ABC Cooking"
   },
   {
    "src": "assets/media/cooking/02.jpg",
    "thumb": "assets/media/cooking/02-t.jpg",
-   "caption": "Cooking class at Maison Bleu"
+   "caption": "Vol-au-vent — ABC Cooking"
   },
   {
    "src": "assets/media/cooking/03.jpg",
    "thumb": "assets/media/cooking/03-t.jpg",
-   "caption": "Cooking class at Maison Bleu"
+   "caption": "Vol-au-vent — ABC Cooking"
   },
   {
    "src": "assets/media/cooking/04.jpg",
    "thumb": "assets/media/cooking/04-t.jpg",
+   "caption": "Vol-au-vent — ABC Cooking"
+  },
+  {
+   "src": "assets/media/cooking/05.jpg",
+   "thumb": "assets/media/cooking/05-t.jpg",
    "caption": "Cooking class at Maison Bleu"
+  },
+  {
+   "src": "assets/media/cooking/06.jpg",
+   "thumb": "assets/media/cooking/06-t.jpg",
+   "caption": "Cooking class at Maison Bleu"
+  },
+  {
+   "src": "assets/media/cooking/07.jpg",
+   "thumb": "assets/media/cooking/07-t.jpg",
+   "caption": "Cooking class at Maison Bleu"
+  },
+  {
+   "src": "assets/media/cooking/08.jpg",
+   "thumb": "assets/media/cooking/08-t.jpg",
+   "caption": "Cooking class at Maison Bleu"
+  },
+  {
+   "src": "assets/media/cooking/09.jpg",
+   "thumb": "assets/media/cooking/09-t.jpg",
+   "caption": "Cooking at Home"
+  }
+ ],
+ "reading": [
+  {
+   "src": "assets/media/reading/01.jpg",
+   "thumb": "assets/media/reading/01-t.jpg",
+   "caption": "A Good Girl's Guide to Murder"
+  },
+  {
+   "src": "assets/media/reading/02.jpg",
+   "thumb": "assets/media/reading/02-t.jpg",
+   "caption": "A Heartbreaking Work of Staggering Genius"
+  },
+  {
+   "src": "assets/media/reading/03.jpg",
+   "thumb": "assets/media/reading/03-t.jpg",
+   "caption": "Good Girl, Bad Blood"
+  },
+  {
+   "src": "assets/media/reading/04.jpg",
+   "thumb": "assets/media/reading/04-t.jpg",
+   "caption": "Holes"
+  },
+  {
+   "src": "assets/media/reading/05.jpg",
+   "thumb": "assets/media/reading/05-t.jpg",
+   "caption": "Kensuke's Kingdom"
+  },
+  {
+   "src": "assets/media/reading/06.jpg",
+   "thumb": "assets/media/reading/06-t.jpg",
+   "caption": "Play It As It Lays"
+  },
+  {
+   "src": "assets/media/reading/07.jpg",
+   "thumb": "assets/media/reading/07-t.jpg",
+   "caption": "Rebound"
+  },
+  {
+   "src": "assets/media/reading/08.jpg",
+   "thumb": "assets/media/reading/08-t.jpg",
+   "caption": "Restart"
+  },
+  {
+   "src": "assets/media/reading/09.jpg",
+   "thumb": "assets/media/reading/09-t.jpg",
+   "caption": "The Bear Came Over The Mountain"
+  },
+  {
+   "src": "assets/media/reading/10.jpg",
+   "thumb": "assets/media/reading/10-t.jpg",
+   "caption": "The Boy In The Striped Pajamas"
+  },
+  {
+   "src": "assets/media/reading/11.jpg",
+   "thumb": "assets/media/reading/11-t.jpg",
+   "caption": "Their Eyes Were Watching God"
+  },
+  {
+   "src": "assets/media/reading/12.jpg",
+   "thumb": "assets/media/reading/12-t.jpg",
+   "caption": "There's A Boy In The Girls' Bathroom"
+  },
+  {
+   "src": "assets/media/reading/13.jpg",
+   "thumb": "assets/media/reading/13-t.jpg",
+   "caption": "Things Fall Apart"
+  },
+  {
+   "src": "assets/media/reading/14.jpg",
+   "thumb": "assets/media/reading/14-t.jpg",
+   "caption": "Wonder"
+  }
+ ],
+ "cinema": [
+  {
+   "src": "assets/media/cinema/01.jpg",
+   "thumb": "assets/media/cinema/01-t.jpg",
+   "caption": "10 Things I Hate About You"
+  },
+  {
+   "src": "assets/media/cinema/02.jpg",
+   "thumb": "assets/media/cinema/02-t.jpg",
+   "caption": "Dune: Part One"
+  },
+  {
+   "src": "assets/media/cinema/03.jpg",
+   "thumb": "assets/media/cinema/03-t.jpg",
+   "caption": "Dune: Part Two"
+  },
+  {
+   "src": "assets/media/cinema/04.jpg",
+   "thumb": "assets/media/cinema/04-t.jpg",
+   "caption": "Inception"
+  },
+  {
+   "src": "assets/media/cinema/05.jpg",
+   "thumb": "assets/media/cinema/05-t.jpg",
+   "caption": "Interstellar"
+  },
+  {
+   "src": "assets/media/cinema/06.jpg",
+   "thumb": "assets/media/cinema/06-t.jpg",
+   "caption": "Moana"
+  },
+  {
+   "src": "assets/media/cinema/07.jpg",
+   "thumb": "assets/media/cinema/07-t.jpg",
+   "caption": "Project Hail Mary"
+  },
+  {
+   "src": "assets/media/cinema/08.jpg",
+   "thumb": "assets/media/cinema/08-t.jpg",
+   "caption": "The Bluey Movie"
+  },
+  {
+   "src": "assets/media/cinema/09.jpg",
+   "thumb": "assets/media/cinema/09-t.jpg",
+   "caption": "The Devil Wears Prada"
+  },
+  {
+   "src": "assets/media/cinema/10.jpg",
+   "thumb": "assets/media/cinema/10-t.jpg",
+   "caption": "The Devil Wears Prada 2"
   }
  ],
  "amusement-parks": [
   {
    "src": "assets/media/amusement-parks/01.jpg",
    "thumb": "assets/media/amusement-parks/01-t.jpg",
-   "caption": ""
+   "caption": "Legoland New York"
   },
   {
    "src": "assets/media/amusement-parks/02.jpg",
    "thumb": "assets/media/amusement-parks/02-t.jpg",
-   "caption": ""
+   "caption": "Six Flags, California"
   },
   {
    "src": "assets/media/amusement-parks/03.jpg",
    "thumb": "assets/media/amusement-parks/03-t.jpg",
-   "caption": ""
+   "caption": "Six Flags, California"
   },
   {
    "src": "assets/media/amusement-parks/04.jpg",
    "thumb": "assets/media/amusement-parks/04-t.jpg",
-   "caption": ""
+   "caption": "Six Flags, New Jersey"
   },
   {
    "src": "assets/media/amusement-parks/05.jpg",
    "thumb": "assets/media/amusement-parks/05-t.jpg",
-   "caption": ""
+   "caption": "Six Flags, New Jersey"
   },
   {
    "src": "assets/media/amusement-parks/06.jpg",
    "thumb": "assets/media/amusement-parks/06-t.jpg",
-   "caption": ""
-  }
- ],
- "fintech-camp": [
+   "caption": "South Bay Shores water park, California"
+  },
   {
-   "src": "assets/media/fintech-camp/01.jpg",
-   "thumb": "assets/media/fintech-camp/01-t.jpg",
-   "caption": "Certificate of Completion — SPH Lippo Village Summer Program 2025",
-   "doc": true
+   "src": "assets/media/amusement-parks/07.jpg",
+   "thumb": "assets/media/amusement-parks/07-t.jpg",
+   "caption": "Universal Studios Singapore"
+  },
+  {
+   "src": "assets/media/amusement-parks/08.jpg",
+   "thumb": "assets/media/amusement-parks/08-t.jpg",
+   "caption": "Universal Studios Singapore"
+  },
+  {
+   "src": "assets/media/amusement-parks/09.jpg",
+   "thumb": "assets/media/amusement-parks/09-t.jpg",
+   "caption": "Wahoo Waterpark, Bandung"
   }
  ]
 };
