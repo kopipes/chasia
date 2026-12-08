@@ -102,7 +102,7 @@ window.SECTIONS = [
     tagline: "Making things by hand — and by ear.",
     intro: [
       "Chasia paints on canvas, throws and hand-builds pottery, draws with wax in traditional batik tulis, and makes music on the piano and in digital software.",
-      "Some of her work carries a message: “Burning Borneo” raises awareness and funds for communities affected by forest-fire haze, and “Mother’s Love Doesn’t Fade” is a portrait of family love painted for her grandmother.",
+      "Some of her work carries a message: “Paradise Lost” raises awareness and funds for communities affected by forest-fire haze, and “Forget Me Not” is a portrait of family love painted for her grandmother.",
     ],
     groups: [
       { id: "painting", num: "4.1", name: "Painting", icon: "brush", intro: "Acrylic and oil on canvas." },
@@ -296,12 +296,13 @@ window.ACTIVITIES = [
   /* ---- 1.4 Writing ---- */
   {
     id: "writing-grade-8", num: "1.4.1", section: "academics", group: "writing",
-    title: "Grade 8 Writing Sample — Graded", org: "ACS Jakarta — Secondary", period: "2026 – 2027", year: 2026, needsInfo: true,
-    summary: "A graded piece of writing from Grade 8.",
+    title: "Grade 8 Writing Samples — Graded", org: "ACS Jakarta — Secondary", period: "2026 – 2027", year: 2026,
+    summary: "Five graded pieces across English, Geography and History.",
     description: [
-      "A graded writing assignment from Chasia’s Grade 8 English coursework, shown with her teacher’s marks and feedback.",
-      "The scanned document will be added here soon.",
+      "In Grade 8 Chasia’s writing reaches beyond English class. This page collects five graded pieces, each shown with her teacher’s marks and feedback.",
+      "In English she wrote a narrative and a news report; in Geography, her CA2 written work and test; and in History, her CA1 written assessment.",
     ],
+    highlights: ["English — narrative", "English — news report", "Geography — CA2 written work and test", "History — CA1"],
     gallery: [],
   },
   {
@@ -343,10 +344,9 @@ window.ACTIVITIES = [
     description: [
       "Fast fashion is the business of producing trendy clothes very quickly and very cheaply. It makes clothing affordable, but it also creates huge amounts of textile waste, uses large amounts of water and energy, and often relies on low-paid garment workers.",
       "Together with the ACS Global Perspectives team, Chasia turned this research topic into action, starting with a seminar event on the ethics of fast fashion — what it costs, who pays, and what young people can do differently.",
-      "The seminar was the first step of a four-part project: it was followed by a clothing donation drive, a video on social media, and recognition from the school.",
+      "The seminar was the first step of a four-part project: it was followed by a donation drive, a video on social media, and recognition from the school. The poster for the seminar and donation drive is below.",
     ],
     highlights: ["Researched the social and environmental costs of fast fashion", "Seminar event", "First step of a four-part campaign"],
-    needsInfo: true,
     gallery: [],
   },
   {
@@ -471,20 +471,20 @@ window.ACTIVITIES = [
   {
     id: "retail-green-rubric", num: "2.2.2", section: "service", group: "environment",
     title: "Retail Green Rubric", org: "Environment project", period: "2026", year: 2026, needsInfo: true,
-    summary: "A project on how shops can be measured — and improved — for their environmental impact.",
+    summary: "A project on how shops can be measured — and improved — for their environmental impact, including green store visits.",
     description: [
       "A rubric is a scoring guide. A “green rubric” for retail sets out clear criteria for how environmentally friendly a shop is — for example how it handles packaging, energy and waste.",
-      "Full details of Chasia’s Retail Green Rubric project, with her certificate, slides and poster, will be added here soon.",
+      "As part of the project Chasia visited retail stores to see their green practices first-hand. Photos from the store visits are below; more details of the project will be added soon.",
     ],
     gallery: [],
   },
   {
     id: "carbon-credit", num: "2.2.3", section: "service", group: "environment",
     title: "Carbon Credit", org: "Environment programme", period: "2026", year: 2026, needsInfo: true,
-    summary: "Learning how carbon credits put a price on reducing emissions.",
+    summary: "Learning how carbon credits put a price on reducing emissions — including a company visit to Perhutani.",
     description: [
       "A carbon credit represents one tonne of carbon dioxide that has been reduced or removed from the atmosphere. Carbon credits are one of the tools used to fund forest protection and cleaner energy.",
-      "Details of Chasia’s Carbon Credit programme and her certificate will be added here soon.",
+      "The programme included a company visit to Perhutani, Indonesia’s state forestry company, which manages large areas of forest on Java. Photos from the visit are below; more details will be added soon.",
     ],
     gallery: [],
   },
@@ -492,11 +492,11 @@ window.ACTIVITIES = [
   /* ---- 2.3 Elderly Care Home ---- */
   {
     id: "elderly-tech", num: "2.3.1", section: "service", group: "elderly",
-    title: "Craft & Music Appreciation; Use of Technology Devices", org: "Elderly Care Home", period: "2026 – Present", year: 2026,
+    title: "Craft & Music Appreciation; Use of Technology Devices", org: "Dementia care centre", period: "2026 – Present", year: 2026,
     role: "Lead Volunteer",
     summary: "Leading regular visits: crafts, music — and teaching residents to use tablets and smartphones to stay in touch with family.",
     description: [
-      "As Lead Volunteer, Chasia invites other volunteers and regularly visits an elderly care home. Together they help residents with crafts and music appreciation sessions.",
+      "As Lead Volunteer, Chasia invites other volunteers and regularly visits a dementia care centre. Together they help residents with crafts and music appreciation sessions.",
       "She also teaches residents how to use technology: checking the news on a tablet, and using a smartphone to send messages and take calls — so they can stay connected with their friends and family members.",
     ],
     highlights: ["Lead Volunteer — invites and organises other volunteers", "Crafts and music appreciation", "Teaching tablets and smartphones"],
@@ -504,13 +504,13 @@ window.ACTIVITIES = [
   },
   {
     id: "elderly-holiday", num: "2.3.2", section: "service", group: "elderly",
-    title: "Holiday Seasons", org: "Elderly Care Home", period: "2025", year: 2025,
+    title: "Visit to a Senior Home", org: "Senior home · with the Student Council", period: "2025", year: 2025,
     role: "Lead Volunteer",
-    summary: "Helping residents write holiday cards to their friends and family.",
+    summary: "A student council trip to a senior home before the holiday season — helping residents write cards to their families.",
     description: [
-      "Before the holiday seasons, Chasia visited the elderly care home to help residents write cards to their friends and family — so that no one was left out of the season’s greetings.",
+      "Before the holiday season, Chasia joined a student council trip to a senior home. She helped residents write cards to their friends and family — so that no one was left out of the season’s greetings.",
     ],
-    highlights: ["Holiday card-writing with residents"],
+    highlights: ["Student council trip to a senior home", "Holiday card-writing with residents"],
     gallery: [],
   },
   {
@@ -622,22 +622,23 @@ window.ACTIVITIES = [
   /* ---- 4.1 Painting ---- */
   {
     id: "burning-borneo", num: "4.1", section: "arts", group: "painting",
-    title: "“Burning Borneo”", org: "Acrylic on canvas", period: "Present", year: 2026,
+    title: "“Paradise Lost”", org: "Acrylic on canvas", period: "Present", year: 2026,
     summary: "A painting to raise funds and awareness for communities affected by toxic haze from forest fires in Kalimantan.",
     description: [
       "Forest and peatland fires in Kalimantan send thick, toxic haze across the region, harming the health of local communities — especially children and the elderly.",
-      "“Burning Borneo” is Chasia’s acrylic painting dedicated to raising awareness of the issue and raising funds for the people affected. ",
+      "“Paradise Lost” is Chasia’s acrylic painting of a burning forest, with an orangutan silhouetted against the flames — dedicated to raising awareness of the issue and raising funds for the people affected.",
+      "Photos of Chasia painting it in the studio are in the gallery below.",
     ],
-    highlights: ["Acrylic on canvas", "Awareness and fundraising for haze-affected communities"],
+    highlights: ["Acrylic on canvas", "A burning Bornean forest and its orangutan", "Awareness and fundraising for haze-affected communities"],
     gallery: [],
   },
   {
     id: "mothers-love", num: "4.1", section: "arts", group: "painting",
-    title: "“Mother’s Love Doesn’t Fade”", org: "Oil on canvas", period: "Present", year: 2026,
+    title: "“Forget Me Not”", org: "Oil on canvas", period: "Present", year: 2026,
     summary: "An oil painting of her father and uncle on graduation day, honouring their mother.",
     description: [
       "Chasia painted this oil portrait from a photograph taken on her father’s graduation day. It shows her father and his brother, and the love and gratitude they feel for their mother — Chasia’s grandmother — who now lives with dementia.",
-      "The title is the message: memories may fade, but a mother’s love does not.",
+      "The title is the message: even as memories fade, the love between a mother and her sons is never forgotten.",
     ],
     highlights: ["Oil on canvas", "Interpreted from a family photograph"],
     gallery: [],
@@ -645,7 +646,7 @@ window.ACTIVITIES = [
   {
     id: "painting-collection", num: "4.1", section: "arts", group: "painting",
     title: "Painting — Collection from the Past", org: "Acrylic on canvas", period: "2024 – 2025", year: 2024,
-    summary: "Landscapes, still life, pop art pet portraits, sunset seascapes and flowers.",
+    summary: "Landscapes and a cherry-blossom waterfall, still life, pop art pet portraits, sunset seascapes and flowers.",
     description: [
       "Before her recent pieces, Chasia explored a wide range of subjects and styles in acrylic: landscapes — including a waterfall framed by cherry blossoms — a still life of oranges, colourful pop-art portraits of pets, sunset seascapes and floral still life.",
     ],
@@ -668,11 +669,11 @@ window.ACTIVITIES = [
   {
     id: "cookie-platters", num: "4.2", section: "arts", group: "pottery",
     title: "Cookie Platters", org: "Ceramics · slabbing, hand-building and pinching", period: "Present", year: 2026,
-    summary: "A crescent-cookie platter made by slabbing, and a snacks platter made by hand-building and pinching.",
+    summary: "A crescent-moon cookie platter, a three-sectional server and a snacks platter — slabbed, hand-built and pinched.",
     description: [
       "For her platters Chasia used hand-building techniques: a Crescent Cookies platter made by slabbing — rolling clay into flat sheets and shaping it — and an assorted snacks platter made with hand-building and pinching.",
     ],
-    highlights: ["Crescent Cookies platter — slabbing", "Assorted snacks platter — hand-built and pinched"],
+    highlights: ["Crescent Moon Cookies platter — slabbing", "Three-sectional server", "Assorted snacks platter — hand-built and pinched"],
     gallery: [],
   },
   {
@@ -698,11 +699,11 @@ window.ACTIVITIES = [
   {
     id: "pottery-collection", num: "4.2", section: "arts", group: "pottery",
     title: "Pottery — Collection from the Past", org: "Ceramics", period: "2024 – 2025", year: 2024,
-    summary: "Her first pieces: a flower vase on the wheel and press-molded calligraphy tiles.",
+    summary: "A bowl from Fayoum, decorative pieces, a flower vase and press-molded calligraphy tiles.",
     description: [
       "Chasia’s earlier ceramic work includes a flower vase thrown on the manual wheel and calligraphy and decorative tiles made with press-molding.",
     ],
-    highlights: ["Flower vase — manual wheel", "Calligraphy and decorative tiles — press-molding"],
+    highlights: ["Bowl (Fayoum)", "Decorative pieces", "Flower vase — manual wheel", "Calligraphy and decorative tiles — press-molding"],
     gallery: [],
   },
 
@@ -753,60 +754,78 @@ window.ACTIVITIES = [
       "Photos from each destination are below.",
     ],
     list: [
-      { title: "Saudi Arabia", text: "" }, { title: "Türkiye", text: "" }, { title: "Egypt", text: "" }, { title: "Australia", text: "" },
-      { title: "Singapore", text: "" }, { title: "Thailand", text: "" }, { title: "United States — California, Hawaii & New York", text: "" },
+      { title: "Saudi Arabia", text: "Makkah · Madinah" }, { title: "Türkiye", text: "Istanbul · Cappadocia" }, { title: "Egypt", text: "Cairo · Luxor · Fayoum" },
+      { title: "Australia", text: "Sydney · Brisbane · Great Ocean Road" }, { title: "Singapore", text: "" }, { title: "Thailand", text: "Bangkok · Phuket" },
+      { title: "United States", text: "California · Hawaii · New York" },
     ],
     gallery: [],
   },
   {
     id: "travel-domestic", num: "5.1.2", section: "interests", group: "travel",
     title: "Travel — Domestic", org: "Travel & Nature", period: "", year: null,
-    summary: "Exploring Indonesia: Bali, Lombok, Sumatera, Bandung and beyond.",
+    summary: "Exploring Indonesia: Bali, Sumatera’s Lake Toba, Bandung, Jogja and beyond.",
     description: [
-      "Indonesia has more than 17,000 islands, and Chasia has been exploring them — from the beaches of Bali and Lombok to the highlands around Bandung and the hills of Cisarua.",
+      "Indonesia has more than 17,000 islands, and Chasia has been exploring them — from the beaches and waterfalls of Bali to Lake Toba and Samosir in North Sumatera, the highlands around Bandung and the hills of Cisarua.",
       "Photos from each destination are below.",
     ],
     list: [
-      { title: "Bali", text: "" }, { title: "Lombok", text: "" }, { title: "Sumatera", text: "" }, { title: "Bandung", text: "" },
-      { title: "Off Bandung", text: "" }, { title: "Sentul", text: "" }, { title: "Cisarua", text: "" }, { title: "Jogja", text: "" },
+      { title: "Bali", text: "Beaches and waterfalls" }, { title: "Lombok", text: "" }, { title: "Sumatera", text: "Medan · Samosir · Lake Toba" }, { title: "Bandung", text: "and around Bandung" },
+      { title: "Sentul", text: "" }, { title: "Cisarua", text: "" }, { title: "Jogja", text: "" },
     ],
     gallery: [],
   },
   {
     id: "cooking", num: "5.2", section: "interests", group: "cooking",
     title: "Cooking", org: "Cooking & baking classes", period: "", year: null,
-    summary: "Classes at Maison Bleu and ABC Cooking.",
+    summary: "Classes at Maison Bleu and ABC Cooking — and cooking at home.",
     description: [
       "Cooking is chemistry you can eat. Chasia has taken classes at Maison Bleu and ABC Cooking, learning to follow — and then adapt — recipes.",
     ],
-    list: [{ title: "Maison Bleu", text: "" }, { title: "ABC Cooking — Class 1", text: "" }, { title: "ABC Cooking — Class 2", text: "" }],
+    list: [{ title: "Maison Bleu", text: "Cooking class" }, { title: "ABC Cooking", text: "Rocher cake · vol-au-vent" }, { title: "At home", text: "Cooking for the family" }],
     gallery: [],
   },
   {
     id: "reading", num: "5.3", section: "interests", group: "reading",
-    title: "Reading", org: "Recent readings", period: "", year: null, needsInfo: true,
-    summary: "Books Chasia has been reading lately.",
-    description: ["A list of Chasia’s recent reads, with their covers, will be added here soon."],
-    list: [],
+    title: "Reading", org: "Recent readings", period: "", year: null,
+    summary: "Fourteen recent reads — from Holes and Wonder to Things Fall Apart and Their Eyes Were Watching God.",
+    description: [
+      "Chasia reads widely: page-turning mysteries, stories about friendship and growing up, and modern classics from around the world.",
+      "Her recent shelf mixes favourites from middle school with books usually read much later — Chinua Achebe, Zora Neale Hurston and Joan Didion among them.",
+    ],
+    list: [
+      { title: "A Good Girl’s Guide to Murder", text: "Holly Jackson" }, { title: "Good Girl, Bad Blood", text: "Holly Jackson" },
+      { title: "A Heartbreaking Work of Staggering Genius", text: "Dave Eggers" }, { title: "Holes", text: "Louis Sachar" },
+      { title: "There’s a Boy in the Girls’ Bathroom", text: "Louis Sachar" }, { title: "Kensuke’s Kingdom", text: "Michael Morpurgo" },
+      { title: "Play It as It Lays", text: "Joan Didion" }, { title: "Rebound", text: "Kwame Alexander" }, { title: "Restart", text: "Gordon Korman" },
+      { title: "The Bear Came Over the Mountain", text: "Alice Munro" }, { title: "The Boy in the Striped Pyjamas", text: "John Boyne" },
+      { title: "Their Eyes Were Watching God", text: "Zora Neale Hurston" }, { title: "Things Fall Apart", text: "Chinua Achebe" }, { title: "Wonder", text: "R. J. Palacio" },
+    ],
     gallery: [],
   },
   {
     id: "cinema", num: "5.4", section: "interests", group: "cinema",
-    title: "Cinema", org: "Recent watches", period: "", year: null, needsInfo: true,
-    summary: "Films Chasia has watched recently.",
-    description: ["A list of Chasia’s recent favourite films, with their posters, will be added here soon."],
-    list: [],
+    title: "Cinema", org: "Recent watches", period: "", year: null,
+    summary: "Ten favourite films — from Interstellar and Dune to Moana and The Devil Wears Prada.",
+    description: [
+      "Big science-fiction worlds, sharp comedies and animated adventures: these are the films Chasia has enjoyed recently.",
+    ],
+    list: [
+      { title: "Interstellar", text: "" }, { title: "Inception", text: "" }, { title: "Dune: Part One", text: "" }, { title: "Dune: Part Two", text: "" },
+      { title: "Project Hail Mary", text: "" }, { title: "10 Things I Hate About You", text: "" }, { title: "The Devil Wears Prada", text: "" },
+      { title: "The Devil Wears Prada 2", text: "" }, { title: "Moana", text: "" }, { title: "The Bluey Movie", text: "" },
+    ],
     gallery: [],
   },
   {
     id: "amusement-parks", num: "5.5", section: "interests", group: "parks",
     title: "Amusement Parks", org: "Theme parks & water parks", period: "", year: null,
-    summary: "Roller coasters and water slides in Singapore, the United States and Bandung.",
+    summary: "Roller coasters, LEGO and water slides in Singapore, the United States and Bandung.",
     description: ["For the thrill of it: theme parks and water parks Chasia has visited."],
     list: [
       { title: "Universal Studios Singapore", text: "" },
       { title: "Six Flags California", text: "" },
       { title: "Six Flags New Jersey", text: "" },
+      { title: "Legoland New York", text: "" },
       { title: "Water park — Southbay Shore, California", text: "" },
       { title: "Water park — Wahoo, Bandung", text: "" },
     ],
