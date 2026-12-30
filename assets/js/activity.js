@@ -15,7 +15,7 @@
     main.innerHTML = `<section class="notfound container">
       <p class="kicker">404</p><h1 class="h2">This page <em>doesn’t exist</em>.</h1>
       <p>The page may have been moved or renamed.</p>
-      <a class="btn btn--ink" href="index.html#all">${icon("arrowLeft")} See all pages</a>
+      <a class="btn btn--ink" href="index.html#sections">${icon("arrowLeft")} See all sections</a>
     </section>`;
     return;
   }

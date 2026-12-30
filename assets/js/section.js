@@ -28,7 +28,6 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">${esc(sec.name)}</span></nav>
       <p class="a-hero__cat">${icon(sec.icon)} Section ${sec.num}</p>
       <h1 class="a-hero__title">${esc(sec.name)}</h1>
-      <p class="a-hero__lead">${esc(sec.tagline)}</p>
       <div class="a-hero__meta">
         <span class="pill">${icon("hash")}${sec.groups.length} sub-sections</span>
         <span class="pill">${icon("book")}${total} pages</span>
@@ -44,7 +43,7 @@
 
   <section class="section s-intro">
     <div class="container about__grid">
-      <div><p class="kicker reveal">Introduction</p><h2 class="h2 reveal">${esc(sec.name)}, <em>in brief</em></h2></div>
+      <div><p class="kicker reveal">${esc(sec.name)} introduction</p><h2 class="h2 reveal">${(() => { const t = esc(sec.tagline), k = t.indexOf(" and "); return k > 0 ? t.slice(0, k) + " <em>" + t.slice(k + 1) + "</em>" : t; })()}</h2></div>
       <div class="about__text">${sec.intro.map((p, i) => `<p class="reveal${i === 0 ? " welcome__first" : ""}">${esc(p)}</p>`).join("")}</div>
     </div>
   </section>
