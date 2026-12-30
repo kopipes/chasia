@@ -24,29 +24,22 @@
 window.SITE = {
   name: "Chasia Pulungan",
   firstName: "Chasia",
-  tagline: "Curious mind. Kind heart. Bold ideas.",
+  tagline: "Curious mind. Caring heart. Courageous spirit.",
   intro:
-    "A Grade 8 student in Jakarta who moves comfortably between a debate podium, a football pitch, a pottery wheel and a neighbourhood volunteer drive — and gives each one her full attention.",
+    "A middle school student in Indonesia who pursues interests in environmental stewardship, community service, and organizational leadership both at and beyond school.",
   // MAIN PAGE — Welcome Message
   welcome: [
-    "Welcome! I’m Chasia — a Grade 8 student at ACS Jakarta. This website is a home for the things I love doing and the people I’ve learned from along the way.",
-    "You’ll find my school work and competitions, the community projects I care about, the sports I train for, the art and music I make, and the places, books and kitchens that keep me curious. Every page has the story behind it, plus photos and videos.",
-    "Thank you for visiting — I hope you find something here that makes you smile.",
+    "Thank you for visiting my portfolio page. It covers the key activities I have worked on over the past four years of my young life.",
+    "These activities are organized around the topics of academics, service, athletics, arts & music, and personal interests. You’ll find my coursework and achievements, the community projects I care about, the sports I train for, the art and music I make, and the places, books and foods that keep me curious and eager to learn more about life.",
+    "I hope what you discover here is useful to better understand what truly drives me.",
   ],
+  // Running banner on the home page — adjectives to be provided (empty = section names)
+  marquee: [],
   // Put a photo at assets/img/portrait.jpg and set: portrait: "assets/img/portrait.jpg"
   portrait: "assets/img/portrait.jpg",
   // MAIN PAGE — Video? : e.g. reel: "assets/media/reel/chasia-reel.mp4"  (or a YouTube id: reelYoutube: "…")
   reel: "",
   reelYoutube: "",
-  // HOME — six highlight cards (in this order)
-  highlights: [
-    { title: "Top Student", label: "Academics · Awards", stat: "Top 10%", statLabel: "of 70+ students, two years running", section: "academics", icon: "award", href: "section.html?s=academics#awards" },
-    { title: "Debate Champion", label: "World Scholar’s Cup", stat: "1st", statLabel: "Overall Team, 2024 Global Round, Bangkok", section: "academics", icon: "mic", href: "activity.html?id=wsc-2024-global" },
-    { title: "Environment Advocate — Ethics of Fast Fashion", label: "Academics · Environment", stat: "4", statLabel: "steps: seminar → donations → video → recognition", section: "academics", icon: "leaf", href: "section.html?s=academics#fast-fashion" },
-    { title: "Soccer Player", label: "Athletics · Soccer", stat: "4", statLabel: "ways she trains: ACS · 3F · private · TFS", section: "athletics", icon: "ball", href: "section.html?s=athletics#soccer" },
-    { title: "Art Works — Painting & Pottery", label: "Arts & Music", stat: "", statLabel: "", section: "arts", icon: "palette", href: "section.html?s=arts#painting" },
-    { title: "Traveller", label: "Interests · Travel & Nature", stat: "7", statLabel: "countries abroad, and across Indonesia", section: "interests", icon: "globe", href: "section.html?s=interests#travel" },
-  ],
   email: "psoeroso@gmail.com",
   location: "Jakarta, Indonesia",
   school: "ACS Jakarta",
@@ -56,10 +49,10 @@ window.SITE = {
 window.SECTIONS = [
   {
     id: "academics", num: "1.0", name: "Academics", short: "Academics", icon: "cap", c1: "#2B44C9", c2: "#6F8DFF",
-    tagline: "Learning that goes beyond the classroom.",
+    tagline: "Initiative and Learning",
+    photo: "assets/media/wsc-2024-global/03.jpg",
     intro: [
-      "Chasia has been recognised as a Top Student — in the top 10% of her grade — two years running, earned a perfect score on the Cambridge Primary Checkpoint, and carried consistent A* and A grades into secondary school.",
-      "Her academic life doesn’t stop at the report card. She has debated and written her way to the World Scholar’s Cup Global Round, turned a Global Perspectives project on fast fashion into a real campaign, and explored business and investing through clubs, competitions and a fintech camp.",
+      "I have been recognized as a Top Student — performing in the top 10% of my grade — for two years running, earned a perfect score on my core curricular checkpoint, and was selected as a student voice representing the school’s perspectives on global impact issues.",
     ],
     groups: [
       { id: "coursework", num: "1.1", name: "Coursework", icon: "book", intro: "Year-by-year results from Grade 5 to Grade 8." },
@@ -72,7 +65,8 @@ window.SECTIONS = [
   },
   {
     id: "service", num: "2.0", name: "Service", short: "Service", icon: "heart", c1: "#B8335F", c2: "#F27CA2",
-    tagline: "Showing up for her school, her neighbours and the planet.",
+    tagline: "Leadership and Impact",
+    photo: "assets/media/elderly-tech/02.jpg",
     intro: [
       "Service is where Chasia’s leadership is most visible. At school she was elected Vice Captain, led events and projects for the Primary Student Council, and conducted the national anthem in front of more than 700 people.",
       "Outside school she organises environmental awareness in her neighbourhood, leads volunteer visits to an elderly care home, and helps prepare food and gifts for the community during Ramadhan and on Fridays.",
@@ -86,7 +80,8 @@ window.SECTIONS = [
   },
   {
     id: "athletics", num: "3.0", name: "Athletics", short: "Athletics", icon: "ball", c1: "#0B7F57", c2: "#3CC38C",
-    tagline: "Training, teamwork and a lot of football.",
+    tagline: "Training and Teamwork",
+    photo: "assets/media/total-football-school/02.jpg",
     intro: [
       "Football is Chasia’s main sport, and she trains it four ways: with the ACS Secondary Girls team, on weekends at the French Football Academy (3F) under the French Football Federation, in weekly private coaching, and — before that — at Total Football School (TFS), inspired by Dutch Total Football.",
       "Before football took over, she swam for the ACS Primary team and earned her green belt in taekwondo.",
@@ -99,7 +94,8 @@ window.SECTIONS = [
   },
   {
     id: "arts", num: "4.0", name: "Arts & Music", short: "Arts & Music", icon: "palette", c1: "#6B35B8", c2: "#B47CF2",
-    tagline: "Making things by hand — and by ear.",
+    tagline: "Reflection and Creativity",
+    photo: "assets/media/burning-borneo/02.jpg",
     intro: [
       "Chasia paints on canvas, throws and hand-builds pottery, draws with wax in traditional batik tulis, and makes music on the piano and in digital software.",
       "Some of her work carries a message: “Paradise Lost” raises awareness and funds for communities affected by forest-fire haze, and “Forget Me Not” is a portrait of family love painted for her grandmother.",
@@ -112,8 +108,9 @@ window.SECTIONS = [
     ],
   },
   {
-    id: "interests", num: "5.0", name: "Interests", short: "Interests", icon: "compass", c1: "#0C6585", c2: "#35B2D3",
-    tagline: "The places, flavours and stories that keep her curious.",
+    id: "interests", num: "5.0", name: "Personal Interests", short: "Personal Interests", icon: "compass", c1: "#0C6585", c2: "#35B2D3",
+    tagline: "Travel and Exploration",
+    photo: "assets/media/travel-domestic/03.jpg",
     intro: [
       "Away from school, Chasia is happiest exploring — new countries and Indonesian islands, cooking classes, a good book, a great film, and the occasional roller coaster.",
       "These interests feed everything else: travel shapes her Global Perspectives work, cooking builds patience and precision, and reading and films give her ideas to debate and write about.",

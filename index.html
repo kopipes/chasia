@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chasia Pulungan — Profile</title>
-  <meta name="description" content="Chasia Pulungan — student, debater, athlete, artist and volunteer from Jakarta. Academics, service, athletics, arts & music, and interests.">
-  <meta property="og:title" content="Chasia Pulungan — Profile">
-  <meta property="og:description" content="Curious mind. Kind heart. Bold ideas.">
+  <title>Chasia Pulungan — Portfolio</title>
+  <meta name="description" content="Chasia Pulungan — portfolio: academics, service, athletics, arts & music, and personal interests.">
+  <meta property="og:title" content="Chasia Pulungan — Portfolio">
+  <meta property="og:description" content="Curious mind. Caring heart. Courageous spirit.">
   <!-- Private profile: shared directly with admission committees, kept out of search engines -->
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="theme-color" content="#FAF7F2">
@@ -26,12 +26,11 @@
       <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span></div>
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow reveal"><span class="dot"></span> Scholar · Debater · Athlete · Artist · Volunteer</p>
           <h1 class="hero__title reveal">Hi, I’m <span class="hl" data-first>Chasia</span>.<br><em data-tagline></em></h1>
           <p class="hero__lead reveal" data-intro></p>
           <div class="hero__actions reveal">
-            <a class="btn btn--ink" href="#sections">Explore my world <span data-icon="arrow"></span></a>
-            <a class="btn btn--ghost" href="#welcome">Read my welcome</a>
+            <a class="btn btn--ink" href="#welcome">Read Welcome <span data-icon="arrow"></span></a>
+            <a class="btn btn--ghost" href="#sections">Explore Section</a>
           </div>
         </div>
         <div class="hero__visual reveal">
@@ -45,18 +44,12 @@
     </section>
 
     <!-- WELCOME MESSAGE -->
-    <section class="section about" id="welcome">
-      <div class="container about__grid">
-        <div>
-          <p class="kicker reveal">Welcome</p>
-          <h2 class="h2 reveal">Five worlds, <em>one way</em> of doing things — all in.</h2>
-        </div>
-        <div class="about__text">
-          <div class="welcome reveal" data-welcome></div>
-          <ul class="facts reveal" data-facts></ul>
-        </div>
+    <section class="section about about--solo" id="welcome">
+      <div class="container welcome-wrap">
+        <p class="kicker reveal">Welcome</p>
+        <div class="welcome reveal" data-welcome></div>
+        <ul class="facts facts--row reveal" data-facts></ul>
       </div>
-      <div class="container stats" data-stats></div>
     </section>
 
     <!-- VIDEO (shown when SITE.reel or SITE.reelYoutube is set) -->
@@ -78,75 +71,33 @@
         <div class="section__head">
           <div>
             <p class="kicker reveal">Explore</p>
-            <h2 class="h2 reveal">Pick a world <em>to explore</em></h2>
+            <h2 class="h2 reveal">Explore <em>by section</em></h2>
           </div>
-          <p class="section__sub reveal">Five sections, each with its own pages. Every page tells the story and holds the photos and videos.</p>
+          <p class="section__sub reveal">Five sections, each with its own pages. Every page tells the story and holds the photos.</p>
         </div>
         <div class="worlds" data-sections></div>
       </div>
     </section>
 
-    <!-- HIGHLIGHTS -->
-    <section class="section" id="highlights">
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
       <div class="container">
         <div class="section__head">
           <div>
-            <p class="kicker reveal">Highlights</p>
-            <h2 class="h2 reveal">Moments she’s <em>proud of</em></h2>
+            <p class="kicker reveal">Timeline</p>
+            <h2 class="h2 reveal">Timeline</h2>
           </div>
-          <a class="link-arrow reveal" href="#all">See every page <span data-icon="arrow"></span></a>
-        </div>
-        <div class="bento" data-featured></div>
-      </div>
-    </section>
-
-    <!-- ALL PAGES -->
-    <section class="section section--tint" id="all">
-      <div class="container">
-        <div class="section__head">
-          <div>
-            <p class="kicker reveal">Everything</p>
-            <h2 class="h2 reveal">All pages, <em>in one place</em></h2>
-          </div>
-          <label class="search reveal">
-            <span data-icon="search"></span>
-            <input type="search" placeholder="Search e.g. “debate”, “pottery”…" aria-label="Search all pages" data-search>
-          </label>
-        </div>
-        <div class="filters" role="tablist" aria-label="Filter by section" data-filters></div>
-        <p class="results-note" aria-live="polite" data-count></p>
-        <div class="grid" data-grid></div>
-        <div class="empty" data-empty hidden>
-          <p>No pages match your search.</p>
-          <button class="btn btn--ghost btn--sm" data-reset>Clear filters</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- JOURNEY -->
-    <section class="section" id="journey">
-      <div class="container">
-        <div class="section__head">
-          <div>
-            <p class="kicker reveal">Journey</p>
-            <h2 class="h2 reveal">Year by year, <em>step by step</em></h2>
-          </div>
-          <p class="section__sub reveal">A timeline of the past few years — most recent first.</p>
+          <p class="section__sub reveal">The past four years — most recent first.</p>
         </div>
         <div class="journey" data-journey></div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="contact__card reveal">
-          <div class="contact__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span></div>
-          <p class="kicker kicker--light">Get in touch</p>
-          <h2 class="h2 h2--light">Let’s <em>connect.</em></h2>
-          <p class="contact__lead">For schools, programmes, competitions or community projects — say hello.</p>
-          <a class="btn btn--light btn--lg" data-email><span data-icon="mail"></span><span data-email-text></span></a>
-        </div>
+    <!-- CONTACT (slim) -->
+    <section class="contact-line" id="contact">
+      <div class="container contact-line__inner">
+        <span class="contact-line__label">Get in touch</span>
+        <a class="contact-line__mail" data-email><span data-icon="mail"></span><span data-email-text></span></a>
       </div>
     </section>
   </main>

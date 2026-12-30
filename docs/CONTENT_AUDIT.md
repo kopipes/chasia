@@ -224,3 +224,14 @@ The Drive folder was reorganised and extended, so all media was re-imported from
 - **New content now on the site:** Grade 8 graded writing (5 pieces), Fast Fashion seminar poster, Vice Captain campaign poster, Carbon Credit (Perhutani company visit), Retail Green Rubric (store visits), dementia centre sessions (2026), student council senior home visit (2025), iftar meal sharing, Friday’s Blessing (5 photos), Taekwondo photo, more paintings (landscape, waterfall), finished pottery pieces (three-sectional server, decorative pieces, bowl from Fayoum, pitcher from Jogja), more travel photos (Saudi Arabia, Türkiye, Egypt, Australia, Thailand, Singapore, USA, Bali, Bandung, Sentul, Sumatera), cooking (ABC Cooking, Maison Bleu, at home), **Reading** (14 books) and **Cinema** (10 films), Legoland New York.
 - **Removed from Drive, so no longer on the site:** the 2024 Companionship photos folder, the extra Teapot/Pitcher work-in-progress photos and 4 of the 6 batik photos.
 - **Still not placed:** `03 Debate / Chasia Debate 03.HEIC` (no year).
+
+---
+
+## 10. Feedback round (Dec 2026)
+
+**Done:** "Interests" renamed to **"Personal Interests"**. Positioning bar removed. Hero buttons are now **Read Welcome** and **Explore Section** (swapped). New landing description and welcome message. Welcome subheading and the four stat boxes removed. Explore cards now have a photo, the section name and the new subheadings (Initiative and Learning · Leadership and Impact · Training and Teamwork · Reflection and Creativity · Travel and Exploration). The same subheadings head each section page's introduction. New Academics introduction. **Highlights** and **Everything** sections removed. **Journey** is now **Timeline**. Contact is a slim line above the footer.
+
+**Waiting for material:** new logo, new home-page photo, adjectives for the running banner (`SITE.marquee` in `data.js`), new contact email.
+
+**Open question:** the new Academics introduction is written in the first person ("I have been recognized…"). The other four section introductions and the activity pages are still in the third person ("Chasia…").
+
