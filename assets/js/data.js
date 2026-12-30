@@ -34,13 +34,21 @@ window.SITE = {
     "I hope what you discover here is useful to better understand what truly drives me.",
   ],
   // Running banner on the home page — adjectives to be provided (empty = section names)
-  marquee: [],
+  marquee: [
+    "Empathetic", "Curious", "Collaborative", "Imaginative", "Energetic", "Courageous", "Resilient", "Attentive",
+    "Patient", "Selfless", "Determined", "Agile", "Perceptive", "Creative", "Thoughtful", "Consistent",
+    "Inclusive", "Resourceful", "Kindhearted", "Dedicated", "Ambitious", "Supportive", "Responsible", "Versatile",
+    "Caring", "Dependable", "Contemplative", "Trustworthy", "Confident", "Principled", "Independent", "Ethical",
+    "Hardworking", "Faithful", "Generous", "Spiritual", "Compassionate", "Approachable", "Respectful", "Committed",
+    "Grateful", "Humble", "Genuine", "Loving", "Innovative", "Considerate", "Inquisitive", "Expressive",
+    "Cooperative", "Accountable",
+  ],
   // Put a photo at assets/img/portrait.jpg and set: portrait: "assets/img/portrait.jpg"
   portrait: "assets/img/portrait.jpg",
   // MAIN PAGE — Video? : e.g. reel: "assets/media/reel/chasia-reel.mp4"  (or a YouTube id: reelYoutube: "…")
   reel: "",
   reelYoutube: "",
-  email: "psoeroso@gmail.com",
+  email: "contact.chasia@gmail.com",
   location: "Jakarta, Indonesia",
   school: "ACS Jakarta",
 };

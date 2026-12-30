@@ -698,3 +698,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .facts--row li { align-items: center; }
 .facts--row li span { flex: 1; }
 .facts--row li strong { flex-basis: 100%; padding-left: 30px; }
+
+/* brand: new logo (Dec 2026) */
+.brand__logo { height: 40px; width: auto; flex: none; transition: transform .3s var(--ease); }
+.brand:hover .brand__logo { transform: rotate(-4deg) scale(1.04); }
+.brand--light .brand__logo { height: 44px; padding: 5px 8px; border-radius: 12px; background: var(--bg); box-sizing: content-box; }
+/* adjectives running banner */
+.mq-word { gap: 0 !important; }
+.mq-dot { font-style: normal; font-size: .55em; color: var(--accent); margin-left: 32px; opacity: .8; }
+.page-activity .header:not(.is-scrolled) .brand__logo { height: 34px; padding: 4px 7px; border-radius: 12px; background: rgba(250,247,242,.94); box-sizing: content-box; }

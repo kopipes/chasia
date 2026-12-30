@@ -115,7 +115,7 @@
     el.innerHTML = `
       <div class="header__inner container">
         <a class="brand" href="index.html" aria-label="${esc(window.SITE.name)} — home">
-          <span class="brand__mark">C</span><span class="brand__word">${esc(window.SITE.firstName)}<i>.</i></span>
+          <img class="brand__logo" src="assets/img/logo.png" alt="" width="66" height="40"><span class="brand__word">${esc(window.SITE.firstName)}<i>.</i></span>
         </a>
         <nav class="nav" aria-label="Main">${sections}</nav>
         <a class="btn btn--sm btn--ink header__cta" href="${home ? "#contact" : "index.html#contact"}">Contact ${icon("arrow")}</a>
@@ -168,7 +168,7 @@
     el.innerHTML = `
       <div class="container footer__inner">
         <div class="footer__brand">
-          <a class="brand brand--light" href="index.html"><span class="brand__mark">C</span><span class="brand__word">${esc(S.firstName)}<i>.</i></span></a>
+          <a class="brand brand--light" href="index.html"><img class="brand__logo" src="assets/img/logo.png" alt="" width="66" height="40"><span class="brand__word">${esc(S.firstName)}<i>.</i></span></a>
           <p>${esc(S.tagline)}</p>
         </div>
         ${window.SECTIONS.map((s) => `<div class="footer__col">
