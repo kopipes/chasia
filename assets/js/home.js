@@ -16,8 +16,10 @@
   $("[data-portrait]").innerHTML = S.portrait
     ? `<img src="${esc(S.portrait)}" alt="Portrait of ${esc(S.name)}">`
     : `<div class="portrait__ph"><span class="portrait__mono">CP</span></div>`;
-  const words = (S.marquee && S.marquee.length ? S.marquee.map((w) => `<span>${icon("sparkle")}${esc(w)}</span>`) : SECS.map((s) => `<span>${icon(s.icon)}${esc(s.name)}</span>`)).join("");
-  $("[data-marquee]").innerHTML = words + words + words;
+  const words = (S.marquee && S.marquee.length ? S.marquee.map((w) => `<span class="mq-word">${esc(w)}<i class="mq-dot" aria-hidden="true">✦</i></span>`) : SECS.map((s) => `<span>${icon(s.icon)}${esc(s.name)}</span>`)).join("");
+  const track = $("[data-marquee]");
+  track.innerHTML = words + words;  // two copies: the track scrolls -50% and loops seamlessly
+  if (S.marquee && S.marquee.length) track.style.animationDuration = `${Math.round(S.marquee.length * 3.2)}s`;
 
   /* ---------- Welcome message ---------- */
   $("[data-welcome]").innerHTML = S.welcome.map((p, i) => `<p${i === 0 ? ' class="welcome__first"' : ""}>${esc(p)}</p>`).join("") +

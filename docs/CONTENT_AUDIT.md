@@ -231,7 +231,7 @@ The Drive folder was reorganised and extended, so all media was re-imported from
 
 **Done:** "Interests" renamed to **"Personal Interests"**. Positioning bar removed. Hero buttons are now **Read Welcome** and **Explore Section** (swapped). New landing description and welcome message. Welcome subheading and the four stat boxes removed. Explore cards now have a photo, the section name and the new subheadings (Initiative and Learning · Leadership and Impact · Training and Teamwork · Reflection and Creativity · Travel and Exploration). The same subheadings head each section page's introduction. New Academics introduction. **Highlights** and **Everything** sections removed. **Journey** is now **Timeline**. Contact is a slim line above the footer.
 
-**Waiting for material:** new logo, new home-page photo, adjectives for the running banner (`SITE.marquee` in `data.js`), new contact email.
+**Waiting for material:** new home-page photo. (Logo, the 50 running-banner adjectives and the new contact email contact.chasia@gmail.com were added on 30 Dec 2026.)
 
-**Open question:** the new Academics introduction is written in the first person ("I have been recognized…"). The other four section introductions and the activity pages are still in the third person ("Chasia…").
+**Voice:** all page text is now in the first person, with American spelling.
 
