@@ -843,32 +843,32 @@ window.MEDIA = {
   {
    "src": "assets/media/elderly-tech/01.jpg",
    "thumb": "assets/media/elderly-tech/01-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   },
   {
    "src": "assets/media/elderly-tech/02.jpg",
    "thumb": "assets/media/elderly-tech/02-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   },
   {
    "src": "assets/media/elderly-tech/03.jpg",
    "thumb": "assets/media/elderly-tech/03-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   },
   {
    "src": "assets/media/elderly-tech/04.jpg",
    "thumb": "assets/media/elderly-tech/04-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   },
   {
    "src": "assets/media/elderly-tech/05.jpg",
    "thumb": "assets/media/elderly-tech/05-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   },
   {
    "src": "assets/media/elderly-tech/06.jpg",
    "thumb": "assets/media/elderly-tech/06-t.jpg",
-   "caption": "Session at a dementia care centre"
+   "caption": "Session at a dementia care center"
   }
  ],
  "elderly-holiday": [

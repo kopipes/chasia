@@ -68,12 +68,12 @@ window.SECTIONS = [
     tagline: "Leadership and Impact",
     photo: "assets/media/elderly-tech/02.jpg",
     intro: [
-      "Service is where Chasia’s leadership is most visible. At school she was elected Vice Captain, led events and projects for the Primary Student Council, and conducted the national anthem in front of more than 700 people.",
-      "Outside school she organises environmental awareness in her neighbourhood, leads volunteer visits to an elderly care home, and helps prepare food and gifts for the community during Ramadhan and on Fridays.",
+      "Service is where my leadership shows most. At school I was elected Vice Captain, led events and projects for the Primary Student Council, and conducted the national anthem in front of more than 700 people.",
+      "Outside school I organize environmental awareness in my neighborhood, lead volunteer visits to an elderly care home, and help prepare food and gifts for the community during Ramadhan and on Fridays.",
     ],
     groups: [
       { id: "school", num: "2.1", name: "School", icon: "flag", intro: "Student government and ceremonial leadership." },
-      { id: "environment", num: "2.2", name: "Environment", icon: "leaf", intro: "Practical action for a cleaner neighbourhood and a greener economy." },
+      { id: "environment", num: "2.2", name: "Environment", icon: "leaf", intro: "Practical action for a cleaner neighborhood and a greener economy." },
       { id: "elderly", num: "2.3", name: "Elderly Care Home", icon: "users", intro: "Three years of visits — from companionship to teaching technology." },
       { id: "islam", num: "2.4", name: "Islamic Giving", icon: "moon", intro: "Faith-based giving: Ramadhan and Friday blessings." },
     ],
@@ -83,11 +83,11 @@ window.SECTIONS = [
     tagline: "Training and Teamwork",
     photo: "assets/media/total-football-school/02.jpg",
     intro: [
-      "Football is Chasia’s main sport, and she trains it four ways: with the ACS Secondary Girls team, on weekends at the French Football Academy (3F) under the French Football Federation, in weekly private coaching, and — before that — at Total Football School (TFS), inspired by Dutch Total Football.",
-      "Before football took over, she swam for the ACS Primary team and earned her green belt in taekwondo.",
+      "Football is my main sport, and I train it four ways: with the ACS Secondary Girls team, on weekends at the French Football Academy (3F) under the French Football Federation, in weekly private coaching, and — before that — at Total Football School (TFS), inspired by Dutch Total Football.",
+      "Before football took over, I swam for the ACS Primary team and earned my green belt in taekwondo.",
     ],
     groups: [
-      { id: "soccer", num: "3.1", name: "Soccer", icon: "ball", intro: "Four ways she trains: the ACS school team, French Football Academy (3F), private coaching and Total Football School (TFS)." },
+      { id: "soccer", num: "3.1", name: "Soccer", icon: "ball", intro: "Four ways I train: the ACS school team, French Football Academy (3F), private coaching and Total Football School (TFS)." },
       { id: "swimming", num: "3.2", name: "Swimming", icon: "waves", intro: "ACS Primary swimming team." },
       { id: "taekwondo", num: "3.3", name: "Taekwondo", icon: "zap", intro: "ACS Primary taekwondo club." },
     ],
@@ -97,8 +97,8 @@ window.SECTIONS = [
     tagline: "Reflection and Creativity",
     photo: "assets/media/burning-borneo/02.jpg",
     intro: [
-      "Chasia paints on canvas, throws and hand-builds pottery, draws with wax in traditional batik tulis, and makes music on the piano and in digital software.",
-      "Some of her work carries a message: “Paradise Lost” raises awareness and funds for communities affected by forest-fire haze, and “Forget Me Not” is a portrait of family love painted for her grandmother.",
+      "I paint on canvas, throw and hand-build pottery, draw with wax in traditional batik tulis, and make music on the piano and in digital software.",
+      "Some of my work carries a message: “Paradise Lost” raises awareness and funds for communities affected by forest-fire haze, and “Forget Me Not” is a portrait of family love painted for my grandmother.",
     ],
     groups: [
       { id: "painting", num: "4.1", name: "Painting", icon: "brush", intro: "Acrylic and oil on canvas." },
@@ -112,8 +112,8 @@ window.SECTIONS = [
     tagline: "Travel and Exploration",
     photo: "assets/media/travel-domestic/03.jpg",
     intro: [
-      "Away from school, Chasia is happiest exploring — new countries and Indonesian islands, cooking classes, a good book, a great film, and the occasional roller coaster.",
-      "These interests feed everything else: travel shapes her Global Perspectives work, cooking builds patience and precision, and reading and films give her ideas to debate and write about.",
+      "Away from school, I am happiest exploring — new countries and Indonesian islands, cooking classes, a good book, a great film, and the occasional roller coaster.",
+      "These interests feed everything else: travel shapes my Global Perspectives work, cooking builds patience and precision, and reading and films give me ideas to debate and write about.",
     ],
     groups: [
       { id: "travel", num: "5.1", name: "Travel & Nature", icon: "globe", intro: "Abroad and across Indonesia." },
@@ -134,8 +134,8 @@ window.ACTIVITIES = [
     title: "Grade 8", org: "ACS Jakarta — Secondary", period: "2026 – 2027 · Present", year: 2026,
     summary: "A grades in Math (84) and English (81) in the first continuous assessment, with a core subject average of 77.6.",
     description: [
-      "Grade 8 is Chasia’s second year of secondary school at ACS Jakarta. In the first Continuous Assessment (CA1) of the year she maintained an A in both Mathematics and English — the two subjects she has kept at the top of her report card since primary school.",
-      "Her core subject average for CA1 is 77.6. The full report card is available in the gallery below.",
+      "Grade 8 is my second year of secondary school at ACS Jakarta. In the first Continuous Assessment (CA1) of the year I maintained an A in both Mathematics and English — the two subjects I have kept at the top of my report card since primary school.",
+      "My core subject average for CA1 is 77.6. The full report card is available in the gallery below.",
     ],
     highlights: ["Mathematics: A (84)", "English: A (81)", "Core subject average: 77.6 (CA1)"],
     gallery: [],
@@ -144,10 +144,10 @@ window.ACTIVITIES = [
     id: "grade-7", num: "1.1.2", section: "academics", group: "coursework",
     title: "Grade 7", org: "ACS Jakarta — Secondary", period: "2025 – 2026", year: 2025,
     stat: { value: "80.9", label: "core subject average" },
-    summary: "A* and A grades in every subject in her first year of secondary school, with a core subject average of 80.9.",
+    summary: "A* and A grades in every subject in my first year of secondary school, with a core subject average of 80.9.",
     description: [
-      "Moving up to secondary school brings more subjects, more teachers and higher expectations. Chasia met that step up by earning A* and A grades in every single subject during Grade 7.",
-      "She finished the year with a core subject average of 80.9. Her Grade 7 report cards are available in the gallery below.",
+      "Moving up to secondary school brings more subjects, more teachers and higher expectations. I met that step up by earning A* and A grades in every single subject during Grade 7.",
+      "I finished the year with a core subject average of 80.9. My Grade 7 report cards are available in the gallery below.",
     ],
     highlights: ["A* and A in all subjects", "Core subject average: 80.9"],
     gallery: [],
@@ -155,10 +155,10 @@ window.ACTIVITIES = [
   {
     id: "grade-6", num: "1.1.3", section: "academics", group: "coursework",
     title: "Grade 6", org: "ACS Jakarta — Primary", period: "2024 – 2025", year: 2024,
-    summary: "Her final year of primary school — a Top Student (top 10%) of the grade and a perfect Cambridge Checkpoint.",
+    summary: "My final year of primary school — a Top Student (top 10%) of the grade and a perfect Cambridge Checkpoint.",
     description: [
-      "Grade 6 was Chasia’s final year of primary school, and her strongest yet. She was recognised as a Top Student of the grade — in the top 10% of more than 70 students — was named as the Top Student in Global Perspectives, and finished the year with a perfect score on the Cambridge Primary Checkpoint.",
-      "Her Grade 6 report card is available in the gallery below. The awards from this year each have their own page under Awards.",
+      "Grade 6 was my final year of primary school, and my strongest yet. I was recognized as a Top Student of the grade — in the top 10% of more than 70 students — was named the Top Student in Global Perspectives, and finished the year with a perfect score on the Cambridge Primary Checkpoint.",
+      "My Grade 6 report card is available in the gallery below. The awards from this year each have their own page under Awards.",
     ],
     highlights: ["Top Student — top 10% of 70+ students", "Top Student — Global Perspectives", "Cambridge Primary Checkpoint: 50/50 in all 3 subjects"],
     gallery: [],
@@ -166,10 +166,10 @@ window.ACTIVITIES = [
   {
     id: "grade-5", num: "1.1.4", section: "academics", group: "coursework",
     title: "Grade 5", org: "ACS Jakarta — Primary", period: "2023 – 2024", year: 2023,
-    summary: "The year she was first recognised as a Top Student — in the top 10% of her grade.",
+    summary: "The year I was first recognized as a Top Student — in the top 10% of my grade.",
     description: [
-      "In Grade 5 Chasia was recognised as a Top Student of the grade — in the top 10% of more than 70 students — a result she would repeat the following year.",
-      "Her Grade 5 report card is available in the gallery below.",
+      "In Grade 5 I was recognized as a Top Student of the grade — in the top 10% of more than 70 students — a result I would repeat the following year.",
+      "My Grade 5 report card is available in the gallery below.",
     ],
     highlights: ["Top Student — top 10% of 70+ students"],
     gallery: [],
@@ -183,8 +183,8 @@ window.ACTIVITIES = [
     summary: "A perfect 50 out of 50 in all three subjects, with Gold for Global Perspectives.",
     description: [
       "The Cambridge Primary Checkpoint is an international assessment taken at the end of primary school by students in Cambridge schools around the world. It assesses English, Mathematics and Science, and gives schools and families an external benchmark of how a student compares internationally.",
-      "In May 2025 Chasia scored a perfect 50/50 — rated “Outstanding” — in all three subjects: English, Mathematics and Science. She was also awarded Gold for Global Perspectives, the subject in which she was named Top Student that same year.",
-      "Her results, certificates and photos — along with the school’s Instagram post celebrating the result — are below.",
+      "In May 2025 I scored a perfect 50/50 — rated “Outstanding” — in all three subjects: English, Mathematics and Science. I was also awarded Gold for Global Perspectives, the subject in which I was named Top Student that same year.",
+      "My results, certificates and photos — along with the school’s Instagram post celebrating the result — are below.",
     ],
     highlights: ["English: Outstanding (50/50)", "Mathematics: Outstanding (50/50)", "Science: Outstanding (50/50)", "Gold for Global Perspectives"],
     badges: ["Perfect Score", "Gold"],
@@ -196,8 +196,8 @@ window.ACTIVITIES = [
     title: "Grade 6 Top Student", org: "ACS Jakarta — Primary", period: "2024 – 2025", year: 2024,
     summary: "Top Student of Grade 6, in the top 10% of more than 70 students.",
     description: [
-      "At the end of primary school, Chasia was recognised as one of the Top Students of Grade 6 — placing her in the top 10% of a grade of more than 70 students.",
-      "It was the second year running that she earned the award, after being named a Top Student in Grade 5.",
+      "At the end of primary school, I was recognized as one of the Top Students of Grade 6 — placing me in the top 10% of a grade of more than 70 students.",
+      "It was the second year running that I earned the award, after being named a Top Student in Grade 5.",
     ],
     highlights: ["Top 10% of 70+ students", "Second consecutive year"],
     badges: ["Top Student"],
@@ -206,10 +206,10 @@ window.ACTIVITIES = [
   {
     id: "grade-6-top-gp", num: "1.2.3", section: "academics", group: "awards",
     title: "Grade 6 Top Student — Global Perspectives", org: "ACS Jakarta — Primary", period: "2024 – 2025", year: 2024,
-    summary: "Top Student in Global Perspectives — the subject where she later earned Gold on the Cambridge Checkpoint.",
+    summary: "Top Student in Global Perspectives — the subject where I later earned Gold on the Cambridge Checkpoint.",
     description: [
-      "Global Perspectives is the Cambridge subject that teaches students to research global issues, weigh different viewpoints, work in teams and reflect on what they learn. Chasia was named Top Student in the subject for Grade 6.",
-      "The same skills led to real projects: with the ACS Global Perspectives team she organised a seminar and donation drive on the ethics of fast fashion, and she earned Gold for Global Perspectives on the Cambridge Primary Checkpoint.",
+      "Global Perspectives is the Cambridge subject that teaches students to research global issues, weigh different viewpoints, work in teams and reflect on what they learn. I was named Top Student in the subject for Grade 6.",
+      "The same skills led to real projects: with the ACS Global Perspectives team I organized a seminar and donation drive on the ethics of fast fashion, and I earned Gold for Global Perspectives on the Cambridge Primary Checkpoint.",
     ],
     highlights: ["Top Student — Global Perspectives", "Gold for GP on Cambridge Checkpoint"],
     badges: ["Top Student"],
@@ -220,8 +220,8 @@ window.ACTIVITIES = [
     title: "Grade 5 Top Student", org: "ACS Jakarta — Primary", period: "2023 – 2024", year: 2023,
     summary: "Top Student of Grade 5, in the top 10% of more than 70 students.",
     description: [
-      "In Grade 5 Chasia was named one of the Top Students of the grade — in the top 10% of more than 70 students.",
-      "She received the Academic Achievement Award (Grade V, Top Student) at the Primary Academic Awards Presentation on 27 August 2024 — the first of two consecutive Top Student awards.",
+      "In Grade 5 I was named one of the Top Students of the grade — in the top 10% of more than 70 students.",
+      "I received the Academic Achievement Award (Grade V, Top Student) at the Primary Academic Awards Presentation on 27 August 2024 — the first of two consecutive Top Student awards.",
     ],
     highlights: ["Top 10% of 70+ students"],
     badges: ["Top Student"],
@@ -235,8 +235,8 @@ window.ACTIVITIES = [
     summary: "Qualified for the Global Round for the second year running, with medals in Debate and Writing.",
     description: [
       "The World Scholar’s Cup is an international academic tournament in which teams of three compete in four events — Team Debate, Collaborative Writing, the Scholar’s Challenge (a multiple-choice test) and the Scholar’s Bowl (a team quiz) — all built around one shared theme that changes every year.",
-      "Competing in the Junior Division at the 2025 Jakarta Regional Round, Chasia earned silver and gold medals in Debate, Collaborative Writing and Individual Writing, and qualified for the Global Round for the second consecutive year.",
-      "Her certificates, photos and qualification letter are below.",
+      "Competing in the Junior Division at the 2025 Jakarta Regional Round, I earned silver and gold medals in Debate, Collaborative Writing and Individual Writing, and qualified for the Global Round for the second consecutive year.",
+      "My certificates, photos and qualification letter are below.",
     ],
     highlights: ["Qualified for the Global Round", "Silver and gold medals in Debate, Collaborative and Individual Writing"],
     badges: ["Global Qualifier"],
@@ -248,9 +248,9 @@ window.ACTIVITIES = [
     stat: { value: "1st", label: "Overall Team, Global Round" },
     summary: "First Place Trophy for Overall Team across all four categories — and a place in the Tournament Final Round at Yale.",
     description: [
-      "The Global Rounds bring together the strongest teams from regional rounds around the world. At the Global Round in Bangkok, Chasia and her teammates won the First Place Trophy for Overall Team — the top team result across all four events combined.",
+      "The Global Rounds bring together the strongest teams from regional rounds around the world. At the Global Round in Bangkok, my teammates and I won the First Place Trophy for Overall Team — the top team result across all four events combined.",
       "The result qualified them for the Tournament Final Round at Yale University in the United States, the final stage of the World Scholar’s Cup season.",
-      "Individually, Chasia earned silver and gold medals in Individual Debate, Team Debate and as a Challenge Scholar.",
+      "Individually, I earned silver and gold medals in Individual Debate, Team Debate and as a Challenge Scholar.",
     ],
     highlights: [
       "First Place Trophy — Overall Team, across all four categories",
@@ -263,10 +263,10 @@ window.ACTIVITIES = [
   {
     id: "wsc-2024-regional", num: "1.3.3", section: "academics", group: "debate",
     title: "World Scholar’s Cup — 2024 Regional Round, Jakarta", org: "World Scholar’s Cup · Junior Division", location: "Jakarta, Indonesia", period: "2024 – 2025", year: 2024,
-    summary: "Three team trophies and medals in all four events — the round that earned her first ticket to the Global Round.",
+    summary: "Three team trophies and medals in all four events — the round that earned my first ticket to the Global Round.",
     description: [
-      "Chasia’s first season in the Junior Division started strongly at the Jakarta Regional Round. Her team took home three trophies: Third Place in Writing, Fourth Place Overall across all four categories, and Fifth Place in the Scholar’s Challenge.",
-      "She also won silver and gold medals in Debate, Writing, the Scholar’s Bowl and the Scholar’s Challenge, and qualified for the Global Round in Bangkok.",
+      "My first season in the Junior Division started strongly at the Jakarta Regional Round. My team took home three trophies: Third Place in Writing, Fourth Place Overall across all four categories, and Fifth Place in the Scholar’s Challenge.",
+      "I also won silver and gold medals in Debate, Writing, the Scholar’s Bowl and the Scholar’s Challenge, and qualified for the Global Round in Bangkok.",
     ],
     highlights: [
       "Third Place Trophy — Writing Team",
@@ -280,10 +280,10 @@ window.ACTIVITIES = [
   {
     id: "wsc-2023-regional", num: "1.3.4", section: "academics", group: "debate",
     title: "World Scholar’s Cup — 2023 Regional Round, Jakarta", org: "World Scholar’s Cup · Skittles Division", location: "Jakarta, Indonesia", period: "2023 – 2024", year: 2023,
-    summary: "Her first World Scholar’s Cup: Top School Scholar for ACS Jakarta, with gold in Debate and Subject.",
+    summary: "My first World Scholar’s Cup: Top School Scholar for ACS Jakarta, with gold in Debate and Subject.",
     description: [
-      "The Skittles Division is the World Scholar’s Cup’s division for younger scholars. Competing in her first tournament at the Jakarta Regional Round, Chasia was named Top School Scholar for ACS Jakarta — the highest-scoring student from her school.",
-      "She won gold medals in Debate and in a subject event, and a silver medal in Team Debate — the start of a four-season run in the competition.",
+      "The Skittles Division is the World Scholar’s Cup’s division for younger scholars. Competing in my first tournament at the Jakarta Regional Round, I was named Top School Scholar for ACS Jakarta — the highest-scoring student from my school.",
+      "I won gold medals in Debate and in a subject event, and a silver medal in Team Debate — the start of a four-season run in the competition.",
     ],
     highlights: ["Top School Scholar — ACS Jakarta", "Gold medals in Debate and Subject", "Silver medal in Team Debate"],
     badges: ["Top School Scholar"],
@@ -296,8 +296,8 @@ window.ACTIVITIES = [
     title: "Grade 8 Writing Samples — Graded", org: "ACS Jakarta — Secondary", period: "2026 – 2027", year: 2026,
     summary: "Five graded pieces across English, Geography and History.",
     description: [
-      "In Grade 8 Chasia’s writing reaches beyond English class. This page collects five graded pieces, each shown with her teacher’s marks and feedback.",
-      "In English she wrote a narrative and a news report; in Geography, her CA2 written work and test; and in History, her CA1 written assessment.",
+      "In Grade 8 my writing reaches beyond English class. This page collects five graded pieces, each shown with my teacher’s marks and feedback.",
+      "In English I wrote a narrative and a news report; in Geography, my CA2 written work and test; and in History, my CA1 written assessment.",
     ],
     highlights: ["English — narrative", "English — news report", "Geography — CA2 written work and test", "History — CA1"],
     gallery: [],
@@ -307,18 +307,18 @@ window.ACTIVITIES = [
     title: "Grade 7 Writing Sample — Graded", org: "ACS Jakarta — Secondary", period: "2025 – 2026", year: 2025,
     summary: "A graded piece of writing from Grade 7, with teacher feedback.",
     description: [
-      "A graded writing assignment from Chasia’s first year of secondary school, shown with her teacher’s marks and feedback.",
-      "Writing is one of the threads that runs through her work — from Collaborative and Individual Writing medals at the World Scholar’s Cup to the scripts and slides behind her community campaigns.",
+      "A graded writing assignment from my first year of secondary school, shown with my teacher’s marks and feedback.",
+      "Writing is one of the threads that runs through my work — from Collaborative and Individual Writing medals at the World Scholar’s Cup to the scripts and slides behind my community campaigns.",
     ],
     gallery: [],
   },
   {
     id: "writing-grade-6", num: "1.4.3", section: "academics", group: "writing",
     title: "Grade 6 Writing Sample — Graded", org: "ACS Jakarta — Primary", period: "2024 – 2025", year: 2024,
-    summary: "A graded piece of writing from her final year of primary school.",
+    summary: "A graded piece of writing from my final year of primary school.",
     description: [
-      "A graded writing assignment from Grade 6, shown with her teacher’s marks and feedback.",
-      "This was the same year her team took Third Place in Writing at the World Scholar’s Cup Jakarta Regional Round.",
+      "A graded writing assignment from Grade 6, shown with my teacher’s marks and feedback.",
+      "This was the same year my team took Third Place in Writing at the World Scholar’s Cup Jakarta Regional Round.",
     ],
     gallery: [],
   },
@@ -327,7 +327,7 @@ window.ACTIVITIES = [
     title: "Primary Writing Competition", org: "ACS Jakarta — Primary", period: "Primary school", year: null, needsInfo: true,
     summary: "Taking part in the primary school writing competition.",
     description: [
-      "Chasia took part in the primary school writing competition at ACS Jakarta. Photos from the competition are below; more details about the entry will be added soon.",
+      "I took part in the primary school writing competition at ACS Jakarta. Photos from the competition are below; more details about my entry will be added soon.",
     ],
     gallery: [],
   },
@@ -340,7 +340,7 @@ window.ACTIVITIES = [
     summary: "A seminar explaining the hidden costs of cheap, fast-changing clothes — to people and to the planet.",
     description: [
       "Fast fashion is the business of producing trendy clothes very quickly and very cheaply. It makes clothing affordable, but it also creates huge amounts of textile waste, uses large amounts of water and energy, and often relies on low-paid garment workers.",
-      "Together with the ACS Global Perspectives team, Chasia turned this research topic into action, starting with a seminar event on the ethics of fast fashion — what it costs, who pays, and what young people can do differently.",
+      "Together with the ACS Global Perspectives team, I turned this research topic into action, starting with a seminar event on the ethics of fast fashion — what it costs, who pays, and what young people can do differently.",
       "The seminar was the first step of a four-part project: it was followed by a donation drive, a video on social media, and recognition from the school. The poster for the seminar and donation drive is below.",
     ],
     highlights: ["Researched the social and environmental costs of fast fashion", "Seminar event", "First step of a four-part campaign"],
@@ -351,8 +351,8 @@ window.ACTIVITIES = [
     title: "Donation Drive", org: "ACS Global Perspectives team", period: "2025", year: 2025,
     summary: "Turning awareness into action with a donation drive.",
     description: [
-      "After the seminar, the team organised a donation drive to turn awareness into action.",
-      "Chasia and two classmates recorded a video, “Evidence of Action: Seminar and Donation”, documenting the seminar and the donation drive from start to finish. The video and photos are below.",
+      "After the seminar, the team organized a donation drive to turn awareness into action.",
+      "Two classmates and I recorded a video, “Evidence of Action: Seminar and Donation”, documenting the seminar and the donation drive from start to finish. The video and photos are below.",
     ],
     highlights: ["Donation drive", "“Evidence of Action” video documenting the project"],
     gallery: [],
@@ -373,7 +373,7 @@ window.ACTIVITIES = [
     title: "Recognition by ACS", org: "ACS Jakarta", period: "2025", year: 2025,
     summary: "The project was featured by ACS Jakarta on Instagram.",
     description: [
-      "ACS Jakarta recognised the Ethics of Fast Fashion project by featuring it on the school’s official Instagram account.",
+      "ACS Jakarta recognized the Ethics of Fast Fashion project by featuring it on the school’s official Instagram account.",
     ],
     highlights: ["Featured on the ACS Jakarta Instagram"],
     links: [{ label: "Watch the reel on Instagram", url: "https://www.instagram.com/reel/DPD7uUGkofk/" }],
@@ -387,9 +387,9 @@ window.ACTIVITIES = [
     role: "Active member · Applying for Treasury role", stat: { value: "6", label: "business & investing projects" },
     summary: "Business plans, investor debates, case competitions and virtual trading — and applying for the club’s Treasury role.",
     description: [
-      "In the Entrepreneurship and AC Investment club, Chasia learns how businesses are planned, funded and run — by actually doing it. She is an active member and is applying for the club’s Treasury role.",
-      "For the school’s United Nations Day charity fair, she led a team of three to develop a business plan within a fixed budget. She has argued for and against business ideas in a Business Investor Debate, competed in a Business Case Competition, and presented a case study on an insurance company expanding into Southeast Asia.",
-      "On the investing side she completed an investment research project, “Big Hero 6”, and uses Stockbit to practise virtual trading — learning how markets move without risking real money.",
+      "In the Entrepreneurship and AC Investment club, I learn how businesses are planned, funded and run — by actually doing it. I am an active member and am applying for the club’s Treasury role.",
+      "For the school’s United Nations Day charity fair, I led a team of three to develop a business plan within a fixed budget. I have argued for and against business ideas in a Business Investor Debate, competed in a Business Case Competition, and presented a case study on an insurance company expanding into Southeast Asia.",
+      "On the investing side I completed an investment research project, “Big Hero 6”, and use Stockbit to practice virtual trading — learning how markets move without risking real money.",
     ],
     highlights: [
       "Led a team of 3 to build a business plan for the UN Day charity fair",
@@ -407,8 +407,8 @@ window.ACTIVITIES = [
     title: "Financial Technology Camp", org: "Sekolah Pelita Harapan Lippo Village · SpeakUp Academy", location: "Lippo Village, Tangerang", period: "2025", year: 2025,
     summary: "“Financial Technology for Young Moguls” — two weeks of fintech and entrepreneurship, ending with a team investment pitch.",
     description: [
-      "Chasia completed “SpeakUp Camp: Financial Technology for Young Moguls”, a two-week camp in the Sekolah Pelita Harapan (SPH) Lippo Village Summer Program 2025, run with SpeakUp Academy for students aged 9 to 16. The programme focused on how technology is used in business, digital finance and entrepreneurship.",
-      "Working in a team of five, she helped develop a business plan and presented it as an Investment Pitch at the end of the camp, and received a Certificate of Completion.",
+      "I completed “SpeakUp Camp: Financial Technology for Young Moguls”, a two-week camp in the Sekolah Pelita Harapan (SPH) Lippo Village Summer Program 2025, run with SpeakUp Academy for students aged 9 to 16. The program focused on how technology is used in business, digital finance and entrepreneurship.",
+      "Working in a team of five, I helped develop a business plan and presented it as an Investment Pitch at the end of the camp, and received a Certificate of Completion.",
     ],
     highlights: ["Two-week summer camp", "Technology, digital finance and entrepreneurship", "5-member team Investment Pitch"],
     gallery: [],
@@ -422,9 +422,9 @@ window.ACTIVITIES = [
     role: "Elected Vice Captain", badges: ["Elected"],
     summary: "Campaigned for School Captain and was elected Vice Captain — stepping in to lead whenever the Captain was away.",
     description: [
-      "Chasia ran for School Captain of the primary school, preparing a campaign and speaking to students about what she would do in the role. She was elected School Vice Captain.",
-      "As Vice Captain she took on the Captain’s responsibilities whenever the School Captain was absent — delivering public addresses at school events and making announcements to the whole primary school.",
-      "Her farewell message as Vice School Captain was published in the primary school yearbook, and her service was recognised with a Certificate of Recognition from ACS Jakarta.",
+      "I ran for School Captain of the primary school, preparing a campaign and speaking to students about what I would do in the role. I was elected School Vice Captain.",
+      "As Vice Captain I took on the Captain’s responsibilities whenever the School Captain was absent — delivering public addresses at school events and making announcements to the whole primary school.",
+      "My farewell message as Vice School Captain was published in the primary school yearbook, and my service was recognized with a Certificate of Recognition from ACS Jakarta.",
     ],
     highlights: ["Campaigned for School Captain", "Elected School Vice Captain (Aug – Dec 2024)", "Delivered public addresses and announcements", "Message published in the primary yearbook"],
     gallery: [],
@@ -432,9 +432,9 @@ window.ACTIVITIES = [
   {
     id: "head-of-events", num: "2.1.2", section: "service", group: "school",
     title: "Student Government: Head of Events and Projects", org: "Primary Student Council · ACS Jakarta", period: "Feb – Dec 2024", year: 2024,
-    summary: "Planned and organised school events and special activity days with the Student Council.",
+    summary: "Planned and organized school events and special activity days with the Student Council.",
     description: [
-      "As Head of Events and Projects, Chasia worked with the Primary Student Council Committee to plan and organise school events and special activity days — from the first idea to the day itself.",
+      "As Head of Events and Projects, I worked with the Primary Student Council Committee to plan and organize school events and special activity days — from the first idea to the day itself.",
     ],
     highlights: ["Planned school events and special activity days", "Worked with the Primary Student Council Committee", "Certificate of Recognition from ACS Jakarta"],
     gallery: [],
@@ -445,8 +445,8 @@ window.ACTIVITIES = [
     stat: { value: "700+", label: "audience members" }, badges: ["Paskibra"],
     summary: "Conducted “Indonesia Raya” for 700+ students, parents and teachers, as part of the Independence Day flag-raising troop.",
     description: [
-      "Paskibra (Pasukan Pengibar Bendera) is the flag-raising troop at the heart of every Indonesian Independence Day ceremony on 17 August. Members train for weeks to perform precise, perfectly synchronised marching drills.",
-      "Chasia was selected for her school’s Paskibra troop, and was given the role of conductor: she led the national anthem “Indonesia Raya” and the national songs for a campus-wide audience of more than 700 primary and secondary students, parents and teachers.",
+      "Paskibra (Pasukan Pengibar Bendera) is the flag-raising troop at the heart of every Indonesian Independence Day ceremony on 17 August. Members train for weeks to perform precise, perfectly synchronized marching drills.",
+      "I was selected for my school’s Paskibra troop, and was given the role of conductor: I led the national anthem “Indonesia Raya” and the national songs for a campus-wide audience of more than 700 primary and secondary students, parents and teachers.",
     ],
     highlights: ["Selected for the Paskibra flag-raising troop", "Conducted “Indonesia Raya” and national songs", "Audience of 700+"],
     gallery: [],
@@ -455,14 +455,14 @@ window.ACTIVITIES = [
   /* ---- 2.2 Environment ---- */
   {
     id: "waste-sorting", num: "2.2.1", section: "service", group: "environment",
-    title: "Waste Sorting Awareness — “Pentingnya Pemilahan Sampah”", org: "Neighbourhood community", period: "2026 – Present", year: 2026,
-    role: "Organiser", stat: { value: "5", label: "streets of neighbours joined" },
-    summary: "Organised a neighbourhood event on why — and how — to sort household waste, joined by neighbours from five streets.",
+    title: "Waste Sorting Awareness — “Pentingnya Pemilahan Sampah”", org: "Neighborhood community", period: "2026 – Present", year: 2026,
+    role: "Organizer", stat: { value: "5", label: "streets of neighbors joined" },
+    summary: "Organized a neighborhood event on why — and how — to sort household waste, joined by neighbors from five streets.",
     description: [
-      "When household rubbish is all mixed together, recycling and composting become much harder. Chasia organised a neighbourhood event called “Pentingnya Pemilahan Sampah” — The Importance of Sorting Waste — to show her neighbours how separating organic waste, recyclables and residual waste at home makes a real difference.",
-      "The event was joined by neighbours from five streets. Slides, posters and photos from the event will be shown below.",
+      "When household rubbish is all mixed together, recycling and composting become much harder. I organized a neighborhood event called “Pentingnya Pemilahan Sampah” — The Importance of Sorting Waste — to show my neighbors how separating organic waste, recyclables and residual waste at home makes a real difference.",
+      "The event was joined by neighbors from five streets. Slides, posters and photos from the event will be shown below.",
     ],
-    highlights: ["Organised a neighbourhood awareness event", "Joined by neighbours from 5 streets", "Slides and posters on sorting waste at home"],
+    highlights: ["Organized a neighborhood awareness event", "Joined by neighbors from 5 streets", "Slides and posters on sorting waste at home"],
     gallery: [],
   },
   {
@@ -471,17 +471,17 @@ window.ACTIVITIES = [
     summary: "A project on how shops can be measured — and improved — for their environmental impact, including green store visits.",
     description: [
       "A rubric is a scoring guide. A “green rubric” for retail sets out clear criteria for how environmentally friendly a shop is — for example how it handles packaging, energy and waste.",
-      "As part of the project Chasia visited retail stores to see their green practices first-hand. Photos from the store visits are below; more details of the project will be added soon.",
+      "As part of the project I visited retail stores to see their green practices first-hand. Photos from the store visits are below; more details of the project will be added soon.",
     ],
     gallery: [],
   },
   {
     id: "carbon-credit", num: "2.2.3", section: "service", group: "environment",
-    title: "Carbon Credit", org: "Environment programme", period: "2026", year: 2026, needsInfo: true,
+    title: "Carbon Credit", org: "Environment program", period: "2026", year: 2026, needsInfo: true,
     summary: "Learning how carbon credits put a price on reducing emissions — including a company visit to Perhutani.",
     description: [
       "A carbon credit represents one tonne of carbon dioxide that has been reduced or removed from the atmosphere. Carbon credits are one of the tools used to fund forest protection and cleaner energy.",
-      "The programme included a company visit to Perhutani, Indonesia’s state forestry company, which manages large areas of forest on Java. Photos from the visit are below; more details will be added soon.",
+      "The program included a company visit to Perhutani, Indonesia’s state forestry company, which manages large areas of forest on Java. Photos from the visit are below; more details will be added soon.",
     ],
     gallery: [],
   },
@@ -489,14 +489,14 @@ window.ACTIVITIES = [
   /* ---- 2.3 Elderly Care Home ---- */
   {
     id: "elderly-tech", num: "2.3.1", section: "service", group: "elderly",
-    title: "Craft & Music Appreciation; Use of Technology Devices", org: "Dementia care centre", period: "2026 – Present", year: 2026,
+    title: "Craft & Music Appreciation; Use of Technology Devices", org: "Dementia care center", period: "2026 – Present", year: 2026,
     role: "Lead Volunteer",
     summary: "Leading regular visits: crafts, music — and teaching residents to use tablets and smartphones to stay in touch with family.",
     description: [
-      "As Lead Volunteer, Chasia invites other volunteers and regularly visits a dementia care centre. Together they help residents with crafts and music appreciation sessions.",
-      "She also teaches residents how to use technology: checking the news on a tablet, and using a smartphone to send messages and take calls — so they can stay connected with their friends and family members.",
+      "As Lead Volunteer, I invite other volunteers and regularly visit a dementia care center. Together we help residents with crafts and music appreciation sessions.",
+      "I also teach residents how to use technology: checking the news on a tablet, and using a smartphone to send messages and take calls — so they can stay connected with their friends and family members.",
     ],
-    highlights: ["Lead Volunteer — invites and organises other volunteers", "Crafts and music appreciation", "Teaching tablets and smartphones"],
+    highlights: ["Lead Volunteer — invites and organizes other volunteers", "Crafts and music appreciation", "Teaching tablets and smartphones"],
     gallery: [],
   },
   {
@@ -505,7 +505,7 @@ window.ACTIVITIES = [
     role: "Lead Volunteer",
     summary: "A student council trip to a senior home before the holiday season — helping residents write cards to their families.",
     description: [
-      "Before the holiday season, Chasia joined a student council trip to a senior home. She helped residents write cards to their friends and family — so that no one was left out of the season’s greetings.",
+      "Before the holiday season, I joined a student council trip to a senior home. I helped residents write cards to their friends and family — so that no one was left out of the season’s greetings.",
     ],
     highlights: ["Student council trip to a senior home", "Holiday card-writing with residents"],
     gallery: [],
@@ -513,10 +513,10 @@ window.ACTIVITIES = [
   {
     id: "elderly-companionship", num: "2.3.3", section: "service", group: "elderly",
     title: "Companionship", org: "Elderly Care Home · with the Primary Student Council and Social Impact Society Club", period: "2024", year: 2024,
-    summary: "Her first visits: chatting, singing and playing games with residents.",
+    summary: "My first visits: chatting, singing and playing games with residents.",
     description: [
-      "Chasia’s first visits to the elderly care home were with the Primary Student Council and the Social Impact Society Club. The students provided companionship to the residents by chatting, singing together, and playing card and board games.",
-      "Those first visits grew into the lead volunteer role she holds today.",
+      "My first visits to the elderly care home were with the Primary Student Council and the Social Impact Society Club. We provided companionship to the residents by chatting, singing together, and playing card and board games.",
+      "Those first visits grew into the lead volunteer role I hold today.",
     ],
     highlights: ["Chatting and singing with residents", "Card and board games", "With the Student Council and Social Impact Society Club"],
     gallery: [],
@@ -530,7 +530,7 @@ window.ACTIVITIES = [
     summary: "Preparing iftar meal boxes for breaking the fast, distributed to mosques in several areas.",
     description: [
       "During Ramadhan, Muslims fast from dawn until sunset and break the fast together at iftar. Sharing iftar with others is a cherished act of kindness.",
-      "As coordinator, Chasia prepares iftar meal boxes — snacks, drinks and meals for breaking the fast — and distributes them to mosques in a number of areas.",
+      "As coordinator, I prepare iftar meal boxes — snacks, drinks and meals for breaking the fast — and distribute them to mosques in a number of areas.",
     ],
     highlights: ["Coordinator", "Iftar meal boxes", "Distributed to mosques in several areas"],
     gallery: [],
@@ -541,18 +541,18 @@ window.ACTIVITIES = [
     role: "Volunteer",
     summary: "Ramadhan hampers with dates, prayer clothes, prayer mats and books.",
     description: [
-      "Chasia helped prepare Ramadhan hampers containing dates, prayer clothes, a prayer mat and a book, and distributed them to neighbours, extended family and people in need.",
+      "I helped prepare Ramadhan hampers containing dates, prayer clothes, a prayer mat and a book, and distributed them to neighbors, extended family and people in need.",
     ],
-    highlights: ["Dates, prayer clothes, prayer mats and books", "For neighbours, family and those in need"],
+    highlights: ["Dates, prayer clothes, prayer mats and books", "For neighbors, family and those in need"],
     gallery: [],
   },
   {
     id: "friday-blessing", num: "2.4.3", section: "service", group: "islam",
     title: "Friday’s Blessing (Jum’at Barokah) — Snack Box", org: "Community initiative", period: "2024", year: 2024,
     role: "Volunteer",
-    summary: "Snack boxes for worshippers after Friday midday prayer at the neighbourhood mosque.",
+    summary: "Snack boxes for worshippers after Friday midday prayer at the neighborhood mosque.",
     description: [
-      "Jum’at Barokah — “blessed Friday” — is a tradition of sharing food and kindness on Fridays. Chasia prepared bags of snacks and drinks and gave them to people who performed the midday Friday prayer at a nearby mosque.",
+      "Jum’at Barokah — “blessed Friday” — is a tradition of sharing food and kindness on Fridays. I prepared bags of snacks and drinks and gave them to people who performed the midday Friday prayer at a nearby mosque.",
     ],
     highlights: ["Weekly on Fridays", "Snacks and drinks for worshippers"],
     gallery: [],
@@ -564,8 +564,8 @@ window.ACTIVITIES = [
     title: "ACS Football Girls", org: "ACS Jakarta · Co-Curricular Activity", period: "Present", year: 2026, role: "Secondary Girls team",
     summary: "Plays for the ACS Secondary Girls football team, with practice twice a week after school.",
     description: [
-      "Chasia is a member of the ACS Football Secondary Girls team and trains with the team twice a week after school.",
-      "Alongside her school team she has weekly one-on-one and small-group private coaching at home or at a nearby park, working on individual skills.",
+      "I am a member of the ACS Football Secondary Girls team and train with the team twice a week after school.",
+      "Alongside my school team I have weekly one-on-one and small-group private coaching at home or at a nearby park, working on individual skills.",
     ],
     highlights: ["Secondary Girls team", "Practice twice weekly", "Plus weekly private coaching"],
     gallery: [],
@@ -576,7 +576,7 @@ window.ACTIVITIES = [
     summary: "Weekend training at an official soccer school under the French Football Federation.",
     description: [
       "3F is an official soccer training school under the French Football Federation (FFF).",
-      "Chasia is a member of the club and trains during weekend sessions.",
+      "I am a member of the club and train during weekend sessions.",
     ],
     highlights: ["Official training school under the French Football Federation", "Weekend sessions"],
     gallery: [],
@@ -587,7 +587,7 @@ window.ACTIVITIES = [
     summary: "Weekend training at a football school inspired by Dutch Total Football.",
     description: [
       "“Total Football” is the Dutch philosophy in which every player can play in any position and the whole team attacks and defends together. TFS soccer club builds its training around that idea.",
-      "Chasia was a member of TFS and trained during weekend sessions.",
+      "I was a member of TFS and trained during weekend sessions.",
     ],
     highlights: ["Dutch Total Football philosophy", "Weekend sessions"],
     gallery: [],
@@ -595,9 +595,9 @@ window.ACTIVITIES = [
   {
     id: "swimming", num: "3.2", section: "athletics", group: "swimming",
     title: "ACS Primary Swimming Team", org: "ACS Jakarta · Co-Curricular Activity", period: "2025", year: 2025, role: "Team member",
-    summary: "Member of the primary swimming team, practising twice a week after school.",
+    summary: "Member of the primary swimming team, practicing twice a week after school.",
     description: [
-      "Chasia was a member of the ACS Primary swimming team and trained twice a week after school — building the stamina and discipline that carry over into her football.",
+      "I was a member of the ACS Primary swimming team and trained twice a week after school — building the stamina and discipline that carry over into my football.",
     ],
     highlights: ["Primary swimming team", "Training twice weekly"],
     gallery: [],
@@ -606,10 +606,10 @@ window.ACTIVITIES = [
     id: "taekwondo", num: "3.3", section: "athletics", group: "taekwondo",
     title: "ACS Primary Taekwondo", org: "ACS Jakarta · Co-Curricular Activity", period: "2023 – 2024", year: 2023,
     badges: ["Green Belt"],
-    summary: "Trained with the primary taekwondo club and earned her Green Belt.",
+    summary: "Trained with the primary taekwondo club and earned my Green Belt.",
     description: [
-      "Taekwondo is a Korean martial art known for its kicks, and for its focus on respect, self-control and perseverance. Students progress through coloured belts as they master new techniques.",
-      "Chasia trained with the ACS Primary taekwondo club and earned her Green Belt.",
+      "Taekwondo is a Korean martial art known for its kicks, and for its focus on respect, self-control and perseverance. Students progress through colored belts as they master new techniques.",
+      "I trained with the ACS Primary taekwondo club and earned my Green Belt.",
     ],
     highlights: ["Earned Green Belt"],
     gallery: [],
@@ -623,8 +623,8 @@ window.ACTIVITIES = [
     summary: "A painting to raise funds and awareness for communities affected by toxic haze from forest fires in Kalimantan.",
     description: [
       "Forest and peatland fires in Kalimantan send thick, toxic haze across the region, harming the health of local communities — especially children and the elderly.",
-      "“Paradise Lost” is Chasia’s acrylic painting of a burning forest, with an orangutan silhouetted against the flames — dedicated to raising awareness of the issue and raising funds for the people affected.",
-      "Photos of Chasia painting it in the studio are in the gallery below.",
+      "“Paradise Lost” is my acrylic painting of a burning forest, with an orangutan silhouetted against the flames — dedicated to raising awareness of the issue and raising funds for the people affected.",
+      "Photos of me painting it in the studio are in the gallery below.",
     ],
     highlights: ["Acrylic on canvas", "A burning Bornean forest and its orangutan", "Awareness and fundraising for haze-affected communities"],
     gallery: [],
@@ -632,9 +632,9 @@ window.ACTIVITIES = [
   {
     id: "mothers-love", num: "4.1", section: "arts", group: "painting",
     title: "“Forget Me Not”", org: "Oil on canvas", period: "Present", year: 2026,
-    summary: "An oil painting of her father and uncle on graduation day, honouring their mother.",
+    summary: "An oil painting of my father and uncle on graduation day, honoring their mother.",
     description: [
-      "Chasia painted this oil portrait from a photograph taken on her father’s graduation day. It shows her father and his brother, and the love and gratitude they feel for their mother — Chasia’s grandmother — who now lives with dementia.",
+      "I painted this oil portrait from a photograph taken on my father’s graduation day. It shows my father and his brother, and the love and gratitude they feel for their mother — my grandmother — who now lives with dementia.",
       "The title is the message: even as memories fade, the love between a mother and her sons is never forgotten.",
     ],
     highlights: ["Oil on canvas", "Interpreted from a family photograph"],
@@ -645,7 +645,7 @@ window.ACTIVITIES = [
     title: "Painting — Collection from the Past", org: "Acrylic on canvas", period: "2024 – 2025", year: 2024,
     summary: "Landscapes and a cherry-blossom waterfall, still life, pop art pet portraits, sunset seascapes and flowers.",
     description: [
-      "Before her recent pieces, Chasia explored a wide range of subjects and styles in acrylic: landscapes — including a waterfall framed by cherry blossoms — a still life of oranges, colourful pop-art portraits of pets, sunset seascapes and floral still life.",
+      "Before my recent pieces, I explored a wide range of subjects and styles in acrylic: landscapes — including a waterfall framed by cherry blossoms — a still life of oranges, colorful pop-art portraits of pets, sunset seascapes and floral still life.",
     ],
     highlights: ["Landscapes — cherry blossom waterfall", "Oranges still life", "Pop art pet portraits", "Sunset seascapes", "Floral still life"],
     gallery: [],
@@ -658,7 +658,7 @@ window.ACTIVITIES = [
     summary: "A matching teapot set thrown on the electric and manual wheel.",
     description: [
       "A teapot is one of the hardest things to make on the potter’s wheel: the body, lid, spout and handle are made separately and have to fit together — and pour without dripping.",
-      "Chasia threw her teapot and cups using both the electric and the manual wheel.",
+      "I threw my teapot and cups using both the electric and the manual wheel.",
     ],
     highlights: ["Electric and manual wheel"],
     gallery: [],
@@ -668,7 +668,7 @@ window.ACTIVITIES = [
     title: "Cookie Platters", org: "Ceramics · slabbing, hand-building and pinching", period: "Present", year: 2026,
     summary: "A crescent-moon cookie platter, a three-sectional server and a snacks platter — slabbed, hand-built and pinched.",
     description: [
-      "For her platters Chasia used hand-building techniques: a Crescent Cookies platter made by slabbing — rolling clay into flat sheets and shaping it — and an assorted snacks platter made with hand-building and pinching.",
+      "For my platters I used hand-building techniques: a Crescent Cookies platter made by slabbing — rolling clay into flat sheets and shaping it — and an assorted snacks platter made with hand-building and pinching.",
     ],
     highlights: ["Crescent Moon Cookies platter — slabbing", "Three-sectional server", "Assorted snacks platter — hand-built and pinched"],
     gallery: [],
@@ -678,7 +678,7 @@ window.ACTIVITIES = [
     title: "Keychains and Figurines", org: "Ceramics · press-molding, carving, hand-building", period: "2024 – Present", year: 2026,
     summary: "Small ceramic pieces: carved keychains and hand-built animal figurines.",
     description: [
-      "Small pieces need careful detail. Chasia made ceramic keychains using press-molding and carving, and a series of animal figurines using hand-building and pinching. She has also hand-built ceramic drink stirrers.",
+      "Small pieces need careful detail. I made ceramic keychains using press-molding and carving, and a series of animal figurines using hand-building and pinching. I have also hand-built ceramic drink stirrers.",
     ],
     highlights: ["Keychains — press-molding and carving", "Animal figurines — hand-built and pinched", "Drink stirrers — hand-built"],
     gallery: [],
@@ -688,7 +688,7 @@ window.ACTIVITIES = [
     title: "Pitcher", org: "Ceramics · manual wheel", period: "2024 – 2025", year: 2024,
     summary: "A pitcher thrown on the manual wheel.",
     description: [
-      "Chasia threw this pitcher on the manual wheel, shaping the spout and attaching the handle by hand.",
+      "I threw this pitcher on the manual wheel, shaping the spout and attaching the handle by hand.",
     ],
     highlights: ["Manual wheel"],
     gallery: [],
@@ -698,7 +698,7 @@ window.ACTIVITIES = [
     title: "Pottery — Collection from the Past", org: "Ceramics", period: "2024 – 2025", year: 2024,
     summary: "A bowl from Fayoum, decorative pieces, a flower vase and press-molded calligraphy tiles.",
     description: [
-      "Chasia’s earlier ceramic work includes a flower vase thrown on the manual wheel and calligraphy and decorative tiles made with press-molding.",
+      "My earlier ceramic work includes a flower vase thrown on the manual wheel and calligraphy and decorative tiles made with press-molding.",
     ],
     highlights: ["Bowl (Fayoum)", "Decorative pieces", "Flower vase — manual wheel", "Calligraphy and decorative tiles — press-molding"],
     gallery: [],
@@ -710,8 +710,8 @@ window.ACTIVITIES = [
     title: "Batik Tulis — Flowers", org: "Hand-drawn batik", period: "2023", year: 2023,
     summary: "Flower motifs drawn in hot wax with a canting — the traditional way of making batik.",
     description: [
-      "Batik tulis (“written batik”) is the traditional, fully hand-made form of Indonesian batik, recognised by UNESCO as part of the world’s intangible cultural heritage. The design is drawn onto cloth with hot wax using a small copper pen called a canting; the cloth is then dyed, and the wax keeps the drawn lines from taking the colour.",
-      "Chasia made batik tulis pieces with flower motifs. Photos and videos of the process are below.",
+      "Batik tulis (“written batik”) is the traditional, fully hand-made form of Indonesian batik, recognized by UNESCO as part of the world’s intangible cultural heritage. The design is drawn onto cloth with hot wax using a small copper pen called a canting; the cloth is then dyed, and the wax keeps the drawn lines from taking the color.",
+      "I made batik tulis pieces with flower motifs. Photos and videos of the process are below.",
     ],
     highlights: ["Hand-drawn with a canting and hot wax", "Flower motifs"],
     gallery: [],
@@ -723,8 +723,8 @@ window.ACTIVITIES = [
     title: "Digital Music", org: "Self-directed", period: "Present", year: 2026,
     summary: "Producing electronic beats and learning digital music software.",
     description: [
-      "Chasia develops beats in the electronic music genre and is learning a range of digital music software — building tracks layer by layer, from drums and bass to melody.",
-      "Audio samples of her tracks will be added here.",
+      "I develop beats in the electronic music genre and am learning a range of digital music software — building tracks layer by layer, from drums and bass to melody.",
+      "Audio samples of my tracks will be added here.",
     ],
     highlights: ["Electronic music beats", "Digital music software"],
     gallery: [],
@@ -732,12 +732,12 @@ window.ACTIVITIES = [
   {
     id: "piano", num: "4.4", section: "arts", group: "music",
     title: "Piano", org: "The Resonanz Music Studio", period: "2024 – 2025", year: 2024,
-    summary: "Weekly private coaching, with recitals at the neighbourhood community centre.",
+    summary: "Weekly private coaching, with recitals at the neighborhood community center.",
     description: [
-      "Chasia trained at The Resonanz Music Studio with weekly private coaching, and performed in recitals at the neighbourhood community centre.",
-      "Videos of her playing will be added here.",
+      "I trained at The Resonanz Music Studio with weekly private coaching, and performed in recitals at the neighborhood community center.",
+      "Videos of my playing will be added here.",
     ],
-    highlights: ["Weekly private coaching", "Recitals at the community centre"],
+    highlights: ["Weekly private coaching", "Recitals at the community center"],
     gallery: [],
   },
 
@@ -747,7 +747,7 @@ window.ACTIVITIES = [
     title: "Travel — International", org: "Travel & Nature", period: "", year: null,
     summary: "From Saudi Arabia and Türkiye to Egypt, Australia, Southeast Asia and the United States.",
     description: [
-      "Travelling has shown Chasia how differently people live, eat, pray and celebrate — and how much they have in common. It feeds directly into her Global Perspectives work.",
+      "Traveling has shown me how differently people live, eat, pray and celebrate — and how much they have in common. It feeds directly into my Global Perspectives work.",
       "Photos from each destination are below.",
     ],
     list: [
@@ -762,7 +762,7 @@ window.ACTIVITIES = [
     title: "Travel — Domestic", org: "Travel & Nature", period: "", year: null,
     summary: "Exploring Indonesia: Bali, Sumatera’s Lake Toba, Bandung, Jogja and beyond.",
     description: [
-      "Indonesia has more than 17,000 islands, and Chasia has been exploring them — from the beaches and waterfalls of Bali to Lake Toba and Samosir in North Sumatera, the highlands around Bandung and the hills of Cisarua.",
+      "Indonesia has more than 17,000 islands, and I have been exploring them — from the beaches and waterfalls of Bali to Lake Toba and Samosir in North Sumatera, the highlands around Bandung and the hills of Cisarua.",
       "Photos from each destination are below.",
     ],
     list: [
@@ -776,7 +776,7 @@ window.ACTIVITIES = [
     title: "Cooking", org: "Cooking & baking classes", period: "", year: null,
     summary: "Classes at Maison Bleu and ABC Cooking — and cooking at home.",
     description: [
-      "Cooking is chemistry you can eat. Chasia has taken classes at Maison Bleu and ABC Cooking, learning to follow — and then adapt — recipes.",
+      "Cooking is chemistry you can eat. I have taken classes at Maison Bleu and ABC Cooking, learning to follow — and then adapt — recipes.",
     ],
     list: [{ title: "Maison Bleu", text: "Cooking class" }, { title: "ABC Cooking", text: "Rocher cake · vol-au-vent" }, { title: "At home", text: "Cooking for the family" }],
     gallery: [],
@@ -786,8 +786,8 @@ window.ACTIVITIES = [
     title: "Reading", org: "Recent readings", period: "", year: null,
     summary: "Fourteen recent reads — from Holes and Wonder to Things Fall Apart and Their Eyes Were Watching God.",
     description: [
-      "Chasia reads widely: page-turning mysteries, stories about friendship and growing up, and modern classics from around the world.",
-      "Her recent shelf mixes favourites from middle school with books usually read much later — Chinua Achebe, Zora Neale Hurston and Joan Didion among them.",
+      "I read widely: page-turning mysteries, stories about friendship and growing up, and modern classics from around the world.",
+      "My recent shelf mixes favorites from middle school with books usually read much later — Chinua Achebe, Zora Neale Hurston and Joan Didion among them.",
     ],
     list: [
       { title: "A Good Girl’s Guide to Murder", text: "Holly Jackson" }, { title: "Good Girl, Bad Blood", text: "Holly Jackson" },
@@ -804,7 +804,7 @@ window.ACTIVITIES = [
     title: "Cinema", org: "Recent watches", period: "", year: null,
     summary: "Ten favourite films — from Interstellar and Dune to Moana and The Devil Wears Prada.",
     description: [
-      "Big science-fiction worlds, sharp comedies and animated adventures: these are the films Chasia has enjoyed recently.",
+      "Big science-fiction worlds, sharp comedies and animated adventures: these are the films I have enjoyed recently.",
     ],
     list: [
       { title: "Interstellar", text: "" }, { title: "Inception", text: "" }, { title: "Dune: Part One", text: "" }, { title: "Dune: Part Two", text: "" },
@@ -817,7 +817,7 @@ window.ACTIVITIES = [
     id: "amusement-parks", num: "5.5", section: "interests", group: "parks",
     title: "Amusement Parks", org: "Theme parks & water parks", period: "", year: null,
     summary: "Roller coasters, LEGO and water slides in Singapore, the United States and Bandung.",
-    description: ["For the thrill of it: theme parks and water parks Chasia has visited."],
+    description: ["For the thrill of it: theme parks and water parks I have visited."],
     list: [
       { title: "Universal Studios Singapore", text: "" },
       { title: "Six Flags California", text: "" },
