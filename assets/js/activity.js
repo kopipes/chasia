@@ -22,6 +22,7 @@
 
   const c = sectionById(a.section), g = groupOf(a);
   document.title = `${a.title.replace(/[“”]/g, "")} — ${S.name}`;
+  ["c1", "c2", "on", "cd"].forEach((k) => document.body.style.setProperty("--" + k, c[k]));
   document.querySelector('meta[name="description"]').setAttribute("content", a.summary);
 
   /* ---------- Gallery data (real or placeholder) ---------- */
@@ -45,7 +46,7 @@
   ].filter((f) => f[2]);
 
   main.innerHTML = `
-  <section class="a-hero" style="--c1:${c.c1};--c2:${c.c2}">
+  <section class="a-hero" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">
     <div class="a-hero__bg" aria-hidden="true"></div>
     <div class="container a-hero__inner">
       <div class="a-hero__copy">
@@ -83,24 +84,24 @@
 
         ${a.highlights && a.highlights.length ? `
         <h2 class="h3 reveal">Highlights</h2>
-        <ul class="ticks">${a.highlights.map((h) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2}">${icon("check")}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
+        <ul class="ticks">${a.highlights.map((h) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">${icon("check")}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
 
         ${a.list && a.list.length ? `
         <h2 class="h3 reveal">${a.group === "travel" ? "Destinations" : a.group === "cooking" ? "Classes" : a.group === "parks" ? "Parks" : "List"}</h2>
-        <ul class="tags">${a.list.map((l) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2}">${icon(g.icon)}<span><strong>${esc(l.title)}</strong>${l.text ? `<small>${esc(l.text)}</small>` : ""}</span></li>`).join("")}</ul>` : ""}
+        <ul class="tags">${a.list.map((l) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">${icon(g.icon)}<span><strong>${esc(l.title)}</strong>${l.text ? `<small>${esc(l.text)}</small>` : ""}</span></li>`).join("")}</ul>` : ""}
 
         ${a.timeline ? `
         <h2 class="h3 reveal">Over the years</h2>
-        <ol class="mini-tl">${a.timeline.map((t) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2}"><span class="mini-tl__when">${esc(t.period)}</span><p>${esc(t.text)}</p></li>`).join("")}</ol>` : ""}
+        <ol class="mini-tl">${a.timeline.map((t) => `<li class="reveal" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}"><span class="mini-tl__when">${esc(t.period)}</span><p>${esc(t.text)}</p></li>`).join("")}</ol>` : ""}
 
         ${a.links && a.links.length ? `
         <h2 class="h3 reveal">Links</h2>
-        <div class="links">${a.links.map((l) => `<a class="linkcard reveal" href="${esc(l.url)}" target="_blank" rel="noopener" style="--c1:${c.c1};--c2:${c.c2}">
+        <div class="links">${a.links.map((l) => `<a class="linkcard reveal" href="${esc(l.url)}" target="_blank" rel="noopener" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">
           <span class="linkcard__icon">${icon("external")}</span><span><strong>${esc(l.label)}</strong><small>${esc(l.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</small></span>${icon("arrowUpRight")}</a>`).join("")}</div>` : ""}
       </article>
 
       <aside class="aside">
-        <div class="factcard reveal" style="--c1:${c.c1};--c2:${c.c2}">
+        <div class="factcard reveal" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">
           <h2 class="factcard__title">At a glance</h2>
           <dl>${facts.map(([i, k, v]) => `<div><dt>${icon(i)}${k}</dt><dd>${esc(v)}</dd></div>`).join("")}
             <div><dt>${icon(c.icon)}Section</dt><dd><a href="${sectionUrl(c.id)}">${c.num} ${esc(c.name)}</a></dd></div>
@@ -147,7 +148,7 @@
       <div class="grid grid--3">${more.map((m) => activityCard(m)).join("")}</div>` : ""}
       <div class="other-areas reveal">
         <p>Other sections</p>
-        <div>${SECS.filter((x) => x.id !== c.id).map((x) => `<a class="chip chip--area" href="${sectionUrl(x.id)}" style="--c1:${x.c1};--c2:${x.c2}">${icon(x.icon)}${esc(x.name)}</a>`).join("")}</div>
+        <div>${SECS.filter((x) => x.id !== c.id).map((x) => `<a class="chip chip--area" href="${sectionUrl(x.id)}" style="--c1:${x.c1};--c2:${x.c2};--on:${x.on};--cd:${x.cd}">${icon(x.icon)}${esc(x.name)}</a>`).join("")}</div>
       </div>
     </div>
   </section>`;
@@ -168,7 +169,7 @@
       ? visible.map((g, i) => {
           const isVid = g.type !== "image";
           const t = thumbOf(g);
-          return `<button class="tile reveal ${isVid ? "tile--video" : ""}" data-i="${i}" aria-label="Open ${isVid ? "video" : "photo"} ${i + 1}${g.caption ? ": " + esc(g.caption) : ""}" style="--c1:${c.c1};--c2:${c.c2}">
+          return `<button class="tile reveal ${isVid ? "tile--video" : ""}" data-i="${i}" aria-label="Open ${isVid ? "video" : "photo"} ${i + 1}${g.caption ? ": " + esc(g.caption) : ""}" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}">
             ${t ? `<img src="${esc(t)}" alt="${esc(g.alt || g.caption || "")}" loading="lazy">` : `<span class="tile__blank" style="aspect-ratio:16/9"></span>`}
             ${isVid ? `<span class="tile__play">${icon("play")}</span>` : `<span class="tile__zoom">${icon("arrowUpRight")}</span>`}
             ${g.caption ? `<span class="tile__cap">${esc(g.caption)}</span>` : ""}
@@ -205,7 +206,7 @@
   lb.querySelector("[data-lb-close]").innerHTML = icon("close");
   lb.querySelector("[data-lb-prev]").innerHTML = icon("chevL");
   lb.querySelector("[data-lb-next]").innerHTML = icon("chevR");
-  lb.style.setProperty("--c1", c.c1); lb.style.setProperty("--c2", c.c2);
+  lb.style.setProperty("--c1", c.c1); lb.style.setProperty("--c2", c.c2); lb.style.setProperty("--on", c.on); lb.style.setProperty("--cd", c.cd);
   let cur = 0, opener = null;
 
   function stageHTML(g) {
@@ -217,7 +218,7 @@
       case "youtube":
         return `<div class="lb-frame"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(g.id)}?autoplay=1&rel=0" title="${esc(g.caption || "Video")}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
       default: // placeholder video
-        return `<div class="lb-frame lb-frame--ph" style="--c1:${c.c1};--c2:${c.c2}"><span class="lb-ph__play">${icon("play")}</span><p>Video coming soon</p><small>Add an .mp4 or a YouTube link in <code>data.js</code></small></div>`;
+        return `<div class="lb-frame lb-frame--ph" style="--c1:${c.c1};--c2:${c.c2};--on:${c.on};--cd:${c.cd}"><span class="lb-ph__play">${icon("play")}</span><p>Video coming soon</p><small>Add an .mp4 or a YouTube link in <code>data.js</code></small></div>`;
     }
   }
 

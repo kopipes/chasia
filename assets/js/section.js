@@ -15,13 +15,14 @@
     return;
   }
   document.title = `${sec.name} — ${S.name}`;
+  ["c1", "c2", "on", "cd"].forEach((k) => document.body.style.setProperty("--" + k, sec[k]));
   document.querySelector('meta[name="description"]').setAttribute("content", sec.intro[0]);
 
   const idx = SECS.indexOf(sec), prev = SECS[idx - 1], next = SECS[idx + 1];
   const total = itemsOf(sec.id).length;
 
   main.innerHTML = `
-  <section class="a-hero s-hero" style="--c1:${sec.c1};--c2:${sec.c2}">
+  <section class="a-hero s-hero" style="--c1:${sec.c1};--c2:${sec.c2};--on:${sec.on};--cd:${sec.cd}">
     <div class="a-hero__bg" aria-hidden="true"></div>
     <span class="s-hero__num" aria-hidden="true">${sec.num}</span>
     <div class="container">
@@ -35,7 +36,7 @@
     </div>
   </section>
 
-  <nav class="subnav" aria-label="${esc(sec.name)} sub-sections" style="--c1:${sec.c1};--c2:${sec.c2}">
+  <nav class="subnav" aria-label="${esc(sec.name)} sub-sections" style="--c1:${sec.c1};--c2:${sec.c2};--on:${sec.on};--cd:${sec.cd}">
     <div class="container subnav__inner">
       ${sec.groups.map((g) => `<a href="#${g.id}" data-g="${g.id}">${icon(g.icon)}<span>${esc(gname(g))}</span><em>${itemsOf(sec.id, g.id).length}</em></a>`).join("")}
     </div>
@@ -50,7 +51,7 @@
 
   ${sec.groups.map((g, gi) => {
     const items = itemsOf(sec.id, g.id);
-    return `<section class="section group ${gi % 2 === 0 ? "section--tint" : ""}" id="${g.id}" style="--c1:${sec.c1};--c2:${sec.c2}">
+    return `<section class="section group ${gi % 2 === 0 ? "section--tint" : ""}" id="${g.id}" style="--c1:${sec.c1};--c2:${sec.c2};--on:${sec.on};--cd:${sec.cd}">
       <div class="container">
         <div class="section__head group__head">
           <div class="group__title">

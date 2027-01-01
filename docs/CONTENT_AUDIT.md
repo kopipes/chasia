@@ -235,3 +235,14 @@ The Drive folder was reorganised and extended, so all media was re-imported from
 
 **Voice:** all page text is now in the first person, with American spelling.
 
+
+---
+
+## 11. Colour scheme (Jan 2027)
+
+Palette: **#D24558 · #FDA6AB · #FAC977 · #C6E9CB · #61A07D**, one colour per section in sitemap order (Academics, Service, Athletics, Arts & Music, Personal Interests). Each section in `data.js` has:
+- `c1` — the palette colour; `c2` — a lighter tint for gradients
+- `on` — text colour on that colour (white on the red; dark text on the pink, yellow, mint and green, which are too light for white text)
+- `cd` — a deeper shade of the same colour for text and icons on cream/white (the light palette colours are not readable as text)
+
+The site accent is now #D24558 (with #FAC977 for the name underline), and the home-page background blobs use the pink, mint and yellow.
