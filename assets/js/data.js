@@ -56,7 +56,7 @@ window.SITE = {
 /* ---------------- 1.0 – 5.0 MAIN SECTIONS ---------------- */
 window.SECTIONS = [
   {
-    id: "academics", num: "1.0", name: "Academics", short: "Academics", icon: "cap", c1: "#2B44C9", c2: "#6F8DFF",
+    id: "academics", num: "1.0", name: "Academics", short: "Academics", icon: "cap", c1: "#D24558", c2: "#E36E7D", on: "#FFFFFF", cd: "#B3303F",
     tagline: "Initiative and Learning",
     photo: "assets/media/wsc-2024-global/03.jpg",
     intro: [
@@ -72,7 +72,7 @@ window.SECTIONS = [
     ],
   },
   {
-    id: "service", num: "2.0", name: "Service", short: "Service", icon: "heart", c1: "#B8335F", c2: "#F27CA2",
+    id: "service", num: "2.0", name: "Service", short: "Service", icon: "heart", c1: "#FDA6AB", c2: "#FFC4C7", on: "#4A1621", cd: "#B83B52",
     tagline: "Leadership and Impact",
     photo: "assets/media/elderly-tech/02.jpg",
     intro: [
@@ -87,7 +87,7 @@ window.SECTIONS = [
     ],
   },
   {
-    id: "athletics", num: "3.0", name: "Athletics", short: "Athletics", icon: "ball", c1: "#0B7F57", c2: "#3CC38C",
+    id: "athletics", num: "3.0", name: "Athletics", short: "Athletics", icon: "ball", c1: "#FAC977", c2: "#FCDCA2", on: "#4A3206", cd: "#8A5A08",
     tagline: "Training and Teamwork",
     photo: "assets/media/total-football-school/02.jpg",
     intro: [
@@ -101,7 +101,7 @@ window.SECTIONS = [
     ],
   },
   {
-    id: "arts", num: "4.0", name: "Arts & Music", short: "Arts & Music", icon: "palette", c1: "#6B35B8", c2: "#B47CF2",
+    id: "arts", num: "4.0", name: "Arts & Music", short: "Arts & Music", icon: "palette", c1: "#C6E9CB", c2: "#DDF2E0", on: "#1D3B25", cd: "#2F7042",
     tagline: "Reflection and Creativity",
     photo: "assets/media/burning-borneo/02.jpg",
     intro: [
@@ -116,7 +116,7 @@ window.SECTIONS = [
     ],
   },
   {
-    id: "interests", num: "5.0", name: "Personal Interests", short: "Personal Interests", icon: "compass", c1: "#0C6585", c2: "#35B2D3",
+    id: "interests", num: "5.0", name: "Personal Interests", short: "Personal Interests", icon: "compass", c1: "#61A07D", c2: "#82B899", on: "#0E2A1B", cd: "#34704F",
     tagline: "Travel and Exploration",
     photo: "assets/media/travel-domestic/03.jpg",
     intro: [

@@ -68,8 +68,8 @@
   /* Decorative cover art when no photo exists — a gradient + big icon */
   function coverArt(a, extraCls = "") {
     const s = sectionById(a.section), g = groupOf(a);
-    if (a.cover) return `<div class="cover ${extraCls}" style="--c1:${s.c1};--c2:${s.c2}"><img src="${esc(a.cover)}" alt="" loading="lazy"></div>`;
-    return `<div class="cover cover--art ${extraCls}" style="--c1:${s.c1};--c2:${s.c2}">
+    if (a.cover) return `<div class="cover ${extraCls}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}"><img src="${esc(a.cover)}" alt="" loading="lazy"></div>`;
+    return `<div class="cover cover--art ${extraCls}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}">
       <span class="cover__icon">${icon(g.icon)}</span><span class="cover__grain"></span>
     </div>`;
   }
@@ -77,7 +77,7 @@
   function activityCard(a, opts = {}) {
     const s = sectionById(a.section), g = groupOf(a);
     const badge = a.badges && a.badges[0] ? `<span class="card__badge">${icon("award")}${esc(a.badges[0])}</span>` : "";
-    return `<a class="card reveal" href="${activityUrl(a)}" style="--c1:${s.c1};--c2:${s.c2}">
+    return `<a class="card reveal" href="${activityUrl(a)}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}">
       <div class="card__media">${coverArt(a)}${badge}</div>
       <div class="card__body">
         <div class="card__meta"><span class="chip chip--cat">${icon(g.icon)}${esc(opts.showSection ? s.short : gname(g))}</span><span class="card__period">${esc(a.period || "")}</span></div>
@@ -94,17 +94,17 @@
     if (!el) return;
     const home = active === "home";
     const sections = window.SECTIONS.map((s) => {
-      const groups = s.groups.map((g) => `<a class="mega__item" href="${sectionUrl(s.id, g.id)}" style="--c1:${s.c1};--c2:${s.c2}">
+      const groups = s.groups.map((g) => `<a class="mega__item" href="${sectionUrl(s.id, g.id)}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}">
           <span class="mega__icon">${icon(g.icon)}</span>
           <span><strong>${esc(gname(g))}</strong><small>${itemsOf(s.id, g.id).length} ${itemsOf(s.id, g.id).length === 1 ? "page" : "pages"}</small></span>
         </a>`).join("");
       return `<div class="nav__drop${active === s.id ? " is-current" : ""}">
           <a class="nav__link" href="${sectionUrl(s.id)}">${esc(s.short)}</a>
           <button class="nav__caret" aria-expanded="false" aria-label="Show ${esc(s.name)} sub-pages">${icon("chevD")}</button>
-          <div class="mega"><a class="mega__head" href="${sectionUrl(s.id)}" style="--c1:${s.c1};--c2:${s.c2}"><span class="mega__icon">${icon(s.icon)}</span><span><strong>${esc(s.name)}</strong><small>${esc(s.tagline)}</small></span>${icon("arrow")}</a><div class="mega__grid">${groups}</div></div>
+          <div class="mega"><a class="mega__head" href="${sectionUrl(s.id)}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}"><span class="mega__icon">${icon(s.icon)}</span><span><strong>${esc(s.name)}</strong><small>${esc(s.tagline)}</small></span>${icon("arrow")}</a><div class="mega__grid">${groups}</div></div>
         </div>`;
     }).join("");
-    const drawerSections = window.SECTIONS.map((s, i) => `<details class="dsec" style="--c1:${s.c1};--c2:${s.c2};--d:${i}">
+    const drawerSections = window.SECTIONS.map((s, i) => `<details class="dsec" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd};--d:${i}">
         <summary><span class="mega__icon">${icon(s.icon)}</span><span>${esc(s.name)}</span>${icon("chevD", "dsec__chev")}</summary>
         <div class="dsec__list">
           <a href="${sectionUrl(s.id)}"><strong>All of ${esc(s.short)}</strong>${icon("arrow")}</a>

@@ -38,7 +38,7 @@
   /* ---------- Explore: one photo card per section ---------- */
   $("[data-sections]").innerHTML = SECS.map((s, i) => {
     const n = itemsOf(s.id).length;
-    return `<a class="world reveal world--${i}${s.photo ? " world--photo" : ""}" href="${sectionUrl(s.id)}" style="--c1:${s.c1};--c2:${s.c2}">
+    return `<a class="world reveal world--${i}${s.photo ? " world--photo" : ""}" href="${sectionUrl(s.id)}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}">
       ${s.photo ? `<span class="world__photo" aria-hidden="true"><img src="${esc(s.photo)}" alt="" loading="lazy"></span>` : `<span class="world__glow" aria-hidden="true"></span>`}
       <span class="world__top"><span class="world__num">${s.num}</span><span class="world__count">${n} pages</span></span>
       <span class="world__icon">${icon(s.icon)}</span>
@@ -59,7 +59,7 @@
       <div class="year__label"><span>${y === now ? "Now" : y}</span><small>${y === now ? y : `${items.length} pages`}</small></div>
       <ul class="year__list">${items.map((a) => {
         const s = sectionById(a.section), g = groupOf(a);
-        return `<li><a href="${activityUrl(a)}" style="--c1:${s.c1};--c2:${s.c2}">
+        return `<li><a href="${activityUrl(a)}" style="--c1:${s.c1};--c2:${s.c2};--on:${s.on};--cd:${s.cd}">
           <span class="year__dot">${icon(g.icon)}</span>
           <span class="year__text"><strong>${esc(a.title)}</strong><small>${esc(s.short)} · ${esc(gname(g))} · ${esc(a.period)}</small></span>
           ${icon("arrow", "year__arrow")}
